@@ -1,0 +1,80 @@
+/*
+ * kayluvpresents.com — design tokens
+ *
+ * Everything in concert.css resolves to a token here. Nothing introduces
+ * a raw spacing, size, radius, shadow or duration value. Before this file
+ * existed the page used 31 distinct spacing values, 21 font sizes and 4
+ * border radii, which is what improvisation looks like when you measure it.
+ *
+ * SPACING — 8-point scale with 4-point half steps, on a 16px root.
+ * TYPE    — seven steps on whole pixels: 13 15 18 20 24 30 72.
+ * RADIUS  — one value. This is a paper-and-print world; it stays close to
+ *           square, and nothing is a capsule.
+ * SHADOW  — two roles only: things resting on the painting, and overlays.
+ *           Both share one ink hue and the same y-to-blur ratio.
+ * MOTION  — one duration, one easing, used everywhere.
+ */
+
+:root{
+  /* ---- colour: every value measured from the poster or the painting ---- */
+  --red:#C6181E;          /* poster title */
+  --ink:#241A1A;          /* poster text block */
+  --cream:#ECE2D5;        /* sky cream #D4BFA3, lifted 55% toward white */
+  --cream-bright:#F3EBDF; /* dialog body, 8.5:1 on the dialog ground */
+  --salmon:#F7B2A4;       /* dialog accent, 5.7:1 on the dialog ground */
+  --gold:#F0A800;         /* ASSET_BRIEF §1: the interactive colour */
+  --orange:#E85C10;
+  --note-paper:#F9EE9F;
+  --note-paper-deep:#F2DE78;
+  --note-ink:#2B2415;
+  --dialog-1:#424241;     /* painting slates, darkened for text contrast */
+  --dialog-2:#323B3F;
+  --dialog-3:#252C2F;
+
+  /* ---- type ---- */
+  --serif:"EB Garamond",Georgia,"Times New Roman",serif;
+  --hand:"Caveat","Bradley Hand",cursive;
+  --t-xs:.8125rem;     /* 13px — credits, fine print */
+  --t-sm:.9375rem;     /* 15px — secondary */
+  --t-base:1.125rem;   /* 18px — body */
+  --t-md:1.25rem;      /* 20px — lead, lyric, section heads */
+  --t-lg:1.5rem;       /* 24px — dialog headings */
+  --t-xl:1.875rem;     /* 30px — dialog titles */
+  --t-display:4.5rem;  /* 72px — the countdown numeral */
+  --lh-tight:1.15;
+  --lh-snug:1.3;
+  --lh-body:1.55;
+  --lh-loose:1.7;
+
+  /* ---- spacing ---- */
+  --s-1:.25rem;  /*  4 */
+  --s-2:.5rem;   /*  8 */
+  --s-3:.75rem;  /* 12 */
+  --s-4:1rem;    /* 16 */
+  --s-5:1.5rem;  /* 24 */
+  --s-6:2rem;    /* 32 */
+  --s-7:3rem;    /* 48 */
+  --s-8:4rem;    /* 64 */
+  --s-9:6rem;    /* 96 */
+
+  /* ---- measure ---- */
+  --w-column:34rem;
+  --w-column-wide:42rem;
+  --w-form:21rem;
+  --w-dialog:33rem;
+
+  /* ---- surface ---- */
+  --radius:2px;
+  --hairline:1px solid rgba(240,232,220,.22);
+  --shadow-raise:0 8px 24px rgba(16,12,9,.45);
+  --shadow-overlay:0 24px 64px rgba(12,9,7,.6);
+
+  /* ---- halos: the painting is the ground, so type carries its own
+         legibility rather than sitting on boxes ---- */
+  --halo-light:0 0 10px rgba(240,232,220,.92),0 0 3px rgba(240,232,220,1);
+  --halo-dark:0 1px 3px rgba(18,14,12,.85),0 0 14px rgba(18,14,12,.6);
+
+  /* ---- motion ---- */
+  --dur:160ms;
+  --ease:cubic-bezier(.2,0,.2,1);
+}

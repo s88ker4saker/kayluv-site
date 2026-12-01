@@ -58,6 +58,8 @@
   phono.addEventListener("click", function () {
     if (audio.paused) {
       if (bar) bar.hidden = false;      // reveal on first activation, keep it
+      // 2.8MB over phone data is a real wait: say so rather than looking dead
+      if (audio.readyState < 3) phono.classList.add("is-loading");
       audio.play().catch(function () {
         phono.setAttribute("aria-label", "Could not play \u201cDay by Day\u201d");
       });
@@ -66,8 +68,10 @@
     }
   });
 
+  audio.addEventListener("playing", function () { phono.classList.remove("is-loading"); });
+  audio.addEventListener("waiting", function () { phono.classList.add("is-loading"); });
   audio.addEventListener("play", function () { setState(true); });
-  audio.addEventListener("pause", function () { setState(false); });
+  audio.addEventListener("pause", function () { setState(false); phono.classList.remove("is-loading"); });
   audio.addEventListener("ended", function () {
     setState(false);
     audio.currentTime = 0;
