@@ -19,3 +19,6 @@ node_modules/
 
 # scratch SVG comparison harness
 _svgtest/
+
+# OG card render harness
+_ogbuild/
