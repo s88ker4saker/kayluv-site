@@ -1,24 +1,48 @@
 /*
- * Countdown to the concert, counted in America/Denver regardless of where
- * the visitor is. Never shows zero or a negative number: day 0 gets its own
- * note, and from Dec 12 the section switches to a thank-you state.
+ * Countdown to the concert, counted in America/Denver wherever the
+ * visitor happens to be. It never shows zero or a negative number: day 0
+ * has its own note and from Dec 12 the section becomes a thank-you.
+ *
+ * Caleb photographs a hand-painted sticky note for each day. PHOTO_DAYS
+ * lists the ones that exist; any day not listed falls back to the drawn
+ * note, so a missing photo degrades quietly instead of leaving a hole.
+ * To add one: drop assets/notes/note-N.webp in and add N here.
  */
 (function () {
   "use strict";
 
-  var CONCERT = { y: 2026, m: 12, d: 11 };          // Dec 11 2026, Denver
+  var CONCERT = { y: 2026, m: 12, d: 11 };
   var TZ = "America/Denver";
+  var PHOTO_DAYS = [2, 3, 4, 5, 6, 7, 8, 9];
 
   var label  = document.getElementById("countdown-label");
   var note   = document.getElementById("note");
   var number = document.getElementById("note-number");
+  var photo  = document.getElementById("note-photo");
   if (!label || !note || !number) return;
 
   function denverTodayUTC() {
-    var parts = new Intl.DateTimeFormat("en-CA", {
+    var p = new Intl.DateTimeFormat("en-CA", {
       timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit"
     }).format(new Date()).split("-");
-    return Date.UTC(+parts[0], +parts[1] - 1, +parts[2]);
+    return Date.UTC(+p[0], +p[1] - 1, +p[2]);
+  }
+
+  function showDrawn(labelText, noteText, isText) {
+    if (photo) { photo.hidden = true; photo.removeAttribute("src"); }
+    note.hidden = false;
+    label.hidden = false;
+    label.textContent = labelText;
+    number.textContent = noteText;
+    note.classList.toggle("is-text", !!isText);
+  }
+
+  function showPhoto(days) {
+    photo.src = "/assets/notes/note-" + days + ".webp";
+    photo.alt = days + (days === 1 ? " day" : " days") + " until the concert";
+    photo.hidden = false;
+    note.hidden = true;
+    label.hidden = true;   // the photo says it in Caleb's own hand
   }
 
   function render() {
@@ -26,23 +50,15 @@
       (Date.UTC(CONCERT.y, CONCERT.m - 1, CONCERT.d) - denverTodayUTC()) / 86400000
     );
 
-    if (days > 1) {
-      label.textContent = "days until the concert";
-      number.textContent = String(days);
-      note.classList.remove("is-text");
-    } else if (days === 1) {
-      label.textContent = "day until the concert";
-      number.textContent = "1";
-      note.classList.remove("is-text");
+    if (days > 0) {
+      if (photo && PHOTO_DAYS.indexOf(days) !== -1) showPhoto(days);
+      else showDrawn(days === 1 ? "day until the concert" : "days until the concert",
+                     String(days), false);
     } else if (days === 0) {
-      label.textContent = "";
-      number.textContent = "Tonight.";
-      note.classList.add("is-text");
+      showDrawn("", "Tonight.", true);
       addProgramLink();
     } else {
-      label.textContent = "";
-      number.textContent = "Thank you.";
-      note.classList.add("is-text");
+      showDrawn("", "Thank you.", true);
       addProgramLink();
     }
   }
@@ -58,6 +74,5 @@
   }
 
   render();
-  // re-check if the tab is left open across local midnight
-  setInterval(render, 60 * 60 * 1000);
+  setInterval(render, 60 * 60 * 1000);   // survive local midnight
 })();
