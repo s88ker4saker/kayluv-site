@@ -128,5 +128,8 @@ University of Utah, awarded to Caleb Martin.
 - **Lost in the Stars (1949) is still under copyright.** Live performance
   is covered by the venue's licensing; the decision has been made not to
   release audio of it.
+- **Brian Flores is credited with one surname by his own request.** His
+  full name is Brian Flores Rodriguez; he asked for "Brian Flores" and
+  wrote the preparation credit line himself. Do not expand it.
 - **Still outstanding:** the guitarist, and durations for the Organ
   Overture and Great Is Thy Faithfulness.
