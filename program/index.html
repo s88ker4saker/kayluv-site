@@ -4,31 +4,273 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Program — Mythmaking of Deseret</title>
-<meta name="description" content="Program for Mythmaking of Deseret, the Senior Composition Concert of Caleb Martin, December 11, 2026.">
+<meta name="description" content="Program for Mythmaking of Deseret, the Senior Composition Concert of Caleb Martin. Friday, December 11, 2026, First United Methodist Church, Salt Lake City.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#17191A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap">
 <style>
-  /* Dark by design: this is read on phones in a darkened hall. */
-  :root{--ink:#EDE6DA;--muted:rgba(237,230,218,.6);--red:#E8554E;--bg:#141211}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);
-       font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
-       font-size:18px;line-height:1.6;-webkit-text-size-adjust:100%}
-  main{max-width:34rem;margin:0 auto;
-       padding:calc(env(safe-area-inset-top,0px) + 3rem) 22px
-               calc(env(safe-area-inset-bottom,0px) + 3rem)}
-  h1{font-size:1.9rem;line-height:1.15;margin:0 0 .3rem;text-transform:uppercase;color:var(--red)}
-  .sub{margin:0 0 2rem;color:var(--muted)}
-  .pending{border:1px solid rgba(237,230,218,.22);border-radius:4px;padding:1.3rem;margin:0 0 2rem}
-  a{color:var(--red);text-underline-offset:3px}
+/*
+ * Read on phones in an unlit hall, so: a warm near-black rather than
+ * pure black (less glare), dimmed cream rather than white, generous
+ * type, and everything inline — a church basement is no place to
+ * depend on a stylesheet request completing.
+ */
+:root{
+  --bg:#17191A;
+  --ink:#E4DCCE;          /* 12.5:1 on the ground */
+  --ink-soft:rgba(228,220,206,.72);
+  --ink-faint:rgba(228,220,206,.5);
+  --accent:#F7B2A4;
+  --rule:rgba(228,220,206,.16);
+  --serif:"EB Garamond",Georgia,"Times New Roman",serif;
+  --s-1:.25rem; --s-2:.5rem; --s-3:.75rem; --s-4:1rem;
+  --s-5:1.5rem; --s-6:2rem; --s-7:3rem; --s-8:4rem;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--serif);font-size:1.125rem;line-height:1.6;
+}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hp{position:absolute;left:-9999px}
+main{
+  max-width:34rem;margin:0 auto;
+  padding:calc(env(safe-area-inset-top,0px) + var(--s-7)) var(--s-5)
+          calc(env(safe-area-inset-bottom,0px) + var(--s-7));
+}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---- masthead ---- */
+.lockup{display:block;width:min(100%,19rem);margin:0 auto var(--s-4)}
+.sub{margin:0;text-align:center;font-size:1rem;color:var(--ink-soft)}
+.when{
+  margin:var(--s-5) 0 0;padding:var(--s-4) 0;text-align:center;
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  line-height:1.5;
+}
+.when strong{display:block;font-size:1.125rem}
+.when span{display:block;font-size:.9375rem;color:var(--ink-soft)}
+.note-line{margin:var(--s-5) 0 0;font-size:.9375rem;font-style:italic;color:var(--ink-soft);text-align:center}
+
+/* ---- running order ---- */
+.part{
+  margin:var(--s-8) 0 var(--s-5);
+  font-size:.8125rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:600;
+}
+ol{list-style:none;margin:0;padding:0;counter-reset:piece}
+.piece{
+  position:relative;
+  margin:0 0 var(--s-6);padding-left:2.25rem;
+  counter-increment:piece;
+}
+.piece::before{
+  content:counter(piece) ".";
+  position:absolute;left:0;top:.1rem;
+  font-size:.9375rem;color:var(--ink-faint);font-variant-numeric:tabular-nums;
+}
+.t{margin:0;font-size:1.25rem;font-weight:700;line-height:1.25}
+.by{margin:var(--s-1) 0 0;font-size:.9375rem;font-style:italic;color:var(--accent)}
+.f{margin:var(--s-2) 0 0;font-size:.9375rem;color:var(--ink-soft)}
+.c{margin:var(--s-1) 0 0;font-size:1rem}
+.intermission{
+  margin:var(--s-8) 0;text-align:center;
+  font-size:.8125rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ink-faint);
+}
+.intermission::before,.intermission::after{content:"— "}
+.intermission::after{content:" —"}
+
+/* ---- personnel ---- */
+.group{margin:0 0 var(--s-5)}
+.group h3{
+  margin:0 0 var(--s-2);font-size:.8125rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-soft);font-weight:600;
+}
+.group p{margin:0;line-height:1.7}
+.group em{color:var(--ink-soft);font-size:.9375rem}
+.prepared{margin:var(--s-3) 0 0;font-size:.9375rem;font-style:italic;color:var(--ink-soft)}
+
+/* ---- signup ---- */
+.signup{margin-top:var(--s-8);padding-top:var(--s-6);border-top:1px solid var(--rule)}
+.signup h2{margin:0 0 var(--s-1);font-size:1.25rem}
+.signup p{margin:0 0 var(--s-4);font-size:.9375rem;color:var(--ink-soft)}
+form{display:flex;flex-direction:column;gap:var(--s-3);max-width:21rem}
+input[type=email],button{
+  font-family:var(--serif);font-size:1.0625rem;
+  padding:var(--s-3) var(--s-4);min-height:48px;border-radius:2px;
+}
+input[type=email]{border:1px solid var(--rule);background:#202324;color:var(--ink)}
+input[type=email]::placeholder{color:var(--ink-faint)}
+button{border:0;background:#C6181E;color:#fff;font-weight:700;cursor:pointer}
+.msg{margin:var(--s-1) 0 0;font-size:.9375rem}
+
+footer{
+  margin-top:var(--s-7);padding-top:var(--s-5);border-top:1px solid var(--rule);
+  font-size:.8125rem;line-height:1.55;color:var(--ink-faint);
+}
+footer p{margin:0 0 var(--s-3)}
+footer cite{font-style:italic}
+
+@media (prefers-reduced-motion: no-preference){
+  a,button{transition:color 160ms ease,background-color 160ms ease}
+}
 </style>
 </head>
 <body>
 <main>
-  <h1>Mythmaking<br>of Deseret</h1>
-  <p class="sub">Program coming soon.</p>
 
-  <p><a href="/">&larr; Concert details</a></p>
+  <img class="lockup" src="/assets/title-lockup.svg" alt="Mythmaking of Deseret">
+  <p class="sub">The Senior Composition Concert of Caleb Martin<br>
+     <em>or,</em> How I Learned to Love Utah</p>
+
+  <div class="when">
+    <strong>Friday, December 11, 2026</strong>
+    <span>7:30 PM &middot; Doors at 7:00</span>
+    <span>First United Methodist Church &middot; Salt Lake City</span>
+  </div>
+
+  <p class="note-line">All pieces composed by Caleb Martin except where otherwise noted.</p>
+
+  <h2 class="part">Part One</h2>
+  <ol>
+    <li class="piece">
+      <p class="t">Organ Overture</p>
+      <p class="f">Organ</p>
+      <p class="c">Scott Mills</p>
+    </li>
+    <li class="piece">
+      <p class="t">Let There Be Light</p>
+      <p class="f">Saxophone quartet &middot; ca. 7&prime;</p>
+      <p class="c">Avery Zeman &middot; Charlotte Smith &middot; Ayden Smith &middot; Jacob Struyk</p>
+    </li>
+    <li class="piece">
+      <p class="t">Lost in the Stars</p>
+      <p class="by">composed by Kurt Weill</p>
+      <p class="f">Voice and piano &middot; 3&prime;35&Prime;</p>
+      <p class="c">Caleb Martin &middot; Millie Eaton</p>
+    </li>
+    <li class="piece">
+      <p class="t">If You Could Hie to Kolob</p>
+      <p class="by">text by W. W. Phelps</p>
+      <p class="f">Barbershop quartet &middot; ca. 3&prime;</p>
+      <p class="c">Dillan Burnett &middot; Liam Mackle &middot; Caleb Martin &middot; Jackson Fowers</p>
+    </li>
+    <li class="piece">
+      <p class="t">Angel or Alien</p>
+      <p class="f">Voice and piano &middot; ca. 9&prime;</p>
+      <p class="c">Caleb Martin &middot; Millie Eaton</p>
+    </li>
+  </ol>
+
+  <p class="intermission">Intermission</p>
+
+  <h2 class="part">Part Two</h2>
+  <ol start="6" style="counter-reset:piece 5">
+    <li class="piece">
+      <p class="t">Great Is Thy Faithfulness</p>
+      <p class="f">Saxophone quartet</p>
+      <p class="c">Avery Zeman &middot; Charlotte Smith &middot; Ayden Smith &middot; Jacob Struyk</p>
+    </li>
+    <li class="piece">
+      <p class="t">At Last!</p>
+      <p class="f">Voice and piano &middot; ca. 3&prime;30&Prime;</p>
+      <p class="c">Dorian Dillon &middot; Millie Eaton</p>
+    </li>
+    <li class="piece">
+      <p class="t">Crickets and the Gulls</p>
+      <p class="f">Two cellos &middot; ca. 3&prime;</p>
+      <p class="c">Aryanna Becerra &middot; Naomi Martin</p>
+    </li>
+    <li class="piece">
+      <p class="t">SLC Refugee Benefit Concert</p>
+      <p class="f">Voice and guitar &middot; ca. 2&prime;30&Prime;</p>
+      <p class="c">Caleb Martin</p>
+    </li>
+    <li class="piece">
+      <p class="t">The Walker Weather Sign</p>
+      <p class="f">Barbershop quartet &middot; 1&prime;50&Prime;</p>
+      <p class="c">Dillan Burnett &middot; Liam Mackle &middot; Caleb Martin &middot; Jackson Fowers</p>
+    </li>
+    <li class="piece">
+      <p class="t">At the River</p>
+      <p class="by">composed by Charles Ives</p>
+      <p class="f">Voice and piano &middot; ca. 2&prime;15&Prime;</p>
+      <p class="c">Caleb Martin &middot; Millie Eaton</p>
+    </li>
+    <li class="piece">
+      <p class="t">Day by Day</p>
+      <p class="f">Barbershop quartet &middot; ca. 2&prime;30&Prime;</p>
+      <p class="c">Dillan Burnett &middot; Liam Mackle &middot; Caleb Martin &middot; Jackson Fowers</p>
+    </li>
+    <li class="piece">
+      <p class="t">At Rest</p>
+      <p class="f">Voice and piano &middot; ca. 5&prime;</p>
+      <p class="c">Caleb Martin &middot; Millie Eaton</p>
+    </li>
+  </ol>
+
+  <h2 class="part">Performers</h2>
+
+  <div class="group">
+    <h3>Saxophone Quartet</h3>
+    <p>Avery Zeman, <em>soprano</em><br>
+       Charlotte Smith, <em>alto</em><br>
+       Ayden Smith, <em>tenor</em><br>
+       Jacob Struyk, <em>baritone</em></p>
+    <p class="prepared">Quartet prepared under the guidance of Dr.&nbsp;Jeffrey Allardyce
+       and DMA student Brian Flores.</p>
+  </div>
+
+  <div class="group">
+    <h3>Barbershop Quartet</h3>
+    <p>Dillan Burnett, <em>tenor</em><br>
+       Liam Mackle, <em>lead</em><br>
+       Caleb Martin, <em>baritone</em><br>
+       Jackson Fowers, <em>bass</em></p>
+  </div>
+
+  <div class="group">
+    <h3>Cellos</h3>
+    <p>Aryanna Becerra<br>Naomi Martin</p>
+  </div>
+
+  <div class="group">
+    <h3>Also appearing</h3>
+    <p>Scott Mills, <em>organ</em><br>
+       Millie Eaton, <em>piano</em><br>
+       Caleb Martin, <em>voice</em><br>
+       Dorian Dillon, <em>voice</em></p>
+  </div>
+
+  <section class="signup" aria-labelledby="su">
+    <h2 id="su">Hear ye, hear ye!</h2>
+    <p>Leave me your address, and I&rsquo;ll write once in a blue moon, when I have
+       something new&hellip; a concert, a song, or a prophecy to share.</p>
+    <form name="signup" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="signup-form">
+      <input type="hidden" name="form-name" value="signup">
+      <p class="hp"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label class="sr-only" for="email">Email address</label>
+      <input id="email" type="email" name="email" placeholder="yourcoolemail@something.com" required autocomplete="email" inputmode="email">
+      <button type="submit">Put me on the list</button>
+      <p class="msg" id="form-msg" role="status" hidden></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>This work was supported by the Undergraduate Research Opportunities Program
+       (UROP) from the Office of Undergraduate Research at the University of Utah,
+       awarded to Caleb Martin.</p>
+    <p><a href="/">&larr; kayluvpresents.com</a></p>
+  </footer>
+
 </main>
+<script src="/js/signup.js" defer></script>
 </body>
 </html>
