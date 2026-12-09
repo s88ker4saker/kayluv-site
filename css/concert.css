@@ -216,6 +216,9 @@ h1 img{display:block;width:100%;margin:0 auto}
 }
 .manicule{font-size:1.22em;line-height:1;vertical-align:-.07em;margin-right:var(--s-1)}
 .opening-actions{margin-top:var(--s-7)}
+.stream-line{margin:var(--s-2) 0 0}
+.stream-line .more-link{font-size:var(--t-sm);text-decoration:none}
+.stream-line .more-link:hover,.stream-line .more-link:focus-visible{text-decoration:underline}
 
 /* ----------------------------------------------------------------- TAIL */
 .tail{
@@ -297,6 +300,7 @@ button[type="submit"][disabled]{opacity:.6;cursor:default}
 .d-facts p{margin:0 0 var(--s-1)}
 .f-date{font-size:var(--t-md);font-weight:700}
 .f-venue{margin-top:var(--s-3) !important}
+.f-parking{margin-top:var(--s-2) !important;font-size:var(--t-sm);color:rgba(243,235,223,.86)}
 .f-free{
   margin-top:var(--s-3) !important;
   font-variant:small-caps;letter-spacing:.06em;color:var(--salmon);
