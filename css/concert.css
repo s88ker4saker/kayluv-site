@@ -217,8 +217,18 @@ h1 img{display:block;width:100%;margin:0 auto}
 .manicule{font-size:1.22em;line-height:1;vertical-align:-.07em;margin-right:var(--s-1)}
 .opening-actions{margin-top:var(--s-7)}
 .stream-line{margin:var(--s-2) 0 0}
-.stream-line .more-link{font-size:var(--t-sm);text-decoration:none}
-.stream-line .more-link:hover,.stream-line .more-link:focus-visible{text-decoration:underline}
+/* Carries a standing underline so it reads as a link at rest, not only
+   on hover — the same signal the lyric uses. */
+.stream-line .more-link{
+  font-size:var(--t-sm);
+  /* text-decoration, not a border: the line wraps, and a border would
+     draw one rule under the whole block instead of under each line. */
+  text-decoration:underline;
+  text-decoration-color:rgba(240,232,220,.45);
+  text-decoration-thickness:1px;
+  text-underline-offset:4px;
+}
+.stream-line .more-link:hover,.stream-line .more-link:focus-visible{text-decoration-color:var(--gold)}
 
 /* ----------------------------------------------------------------- TAIL */
 .tail{
@@ -294,8 +304,8 @@ button[type="submit"][disabled]{opacity:.6;cursor:default}
 .d-lead{line-height:var(--lh-body)}
 
 .d-facts{
-  margin:var(--s-5) 0 var(--s-2);padding:var(--s-4) 0;
-  border-top:var(--hairline);border-bottom:var(--hairline);
+  margin:0 0 var(--s-5);padding:0 0 var(--s-4);
+  border-bottom:var(--hairline);
 }
 .d-facts p{margin:0 0 var(--s-1)}
 .f-date{font-size:var(--t-md);font-weight:700}

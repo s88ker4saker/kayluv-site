@@ -13,7 +13,7 @@
 
   var CONCERT = { y: 2026, m: 12, d: 11 };
   var TZ = "America/Denver";
-  var PHOTO_DAYS = [2, 3, 4, 5, 6, 7, 8, 9];
+  var PHOTO_DAYS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 
   var label  = document.getElementById("countdown-label");
   var note   = document.getElementById("note");
