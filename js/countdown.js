@@ -13,7 +13,7 @@
 
   var CONCERT = { y: 2026, m: 12, d: 11 };
   var TZ = "America/Denver";
-  var PHOTO_DAYS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+  var PHOTO_DAYS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 
   var label  = document.getElementById("countdown-label");
   var note   = document.getElementById("note");
@@ -37,9 +37,9 @@
     note.classList.toggle("is-text", !!isText);
   }
 
-  function showPhoto(days) {
+  function showPhoto(days, alt) {
     photo.src = "/assets/notes/note-" + days + ".webp";
-    photo.alt = days + (days === 1 ? " day" : " days") + " until the concert";
+    photo.alt = alt || (days + (days === 1 ? " day" : " days") + " until the concert");
     photo.hidden = false;
     note.hidden = true;
     label.hidden = true;   // the photo says it in Caleb's own hand
@@ -55,7 +55,11 @@
       else showDrawn(days === 1 ? "day until the concert" : "days until the concert",
                      String(days), false);
     } else if (days === 0) {
-      showDrawn("", "Tonight.", true);
+      if (photo && PHOTO_DAYS.indexOf(0) !== -1) {
+        showPhoto(0, "The concert is tonight. I\u2019ll see you all there.");
+      } else {
+        showDrawn("", "Tonight.", true);
+      }
       addProgramLink();
     } else {
       showDrawn("", "Thank you.", true);
