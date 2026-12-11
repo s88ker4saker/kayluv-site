@@ -304,7 +304,7 @@ Benefit concert for dust bowl ecology,
 Singin’ my song at the SLC refugee,
 Singing for you and for me, oh, I’m singing, for you and for me
 
-You want to Make the salt lake Great again too busy gerrymanderin’
+You want to Make the Salt Lake Great again too busy gerrymanderin’
 Instead you socialize the losses and then privatize the prophets
 
 The brine shrimp are dead, the birds all have fled,
@@ -317,7 +317,7 @@ The water and gas, were the things to run out first
 So now we’re pulling handcarts, with dirty
 sodas to quench our thirst
 the journey of the pioneers, now plays out in reverse
-The Desert bloom has wilted so goodbye,
+The desert bloom has wilted so goodbye,
 
 But here I am,
 
