@@ -118,54 +118,329 @@ University of Utah, awarded to Caleb Martin.
 
 These exist for the digital program only — the printed one stays small.
 Each heading's slug is the anchor the page uses, so `/program#at-rest`
-opens that piece's lyrics directly. Keep the slugs stable once the QR
-codes are printed.
+opens that piece's lyrics directly. **Keep the slugs stable: they are
+reachable from the QR code printed in the paper program.**
 
-Blank stanzas are preserved; one blank line between stanzas.
-
-### Lost in the Stars — `lost-in-the-stars`
-
-> **Rights check needed before this one is published.** Music by Kurt Weill
-> (d. 1950), lyric by Maxwell Anderson (d. 1959), from the 1949 musical.
-> Performing it is one thing; reproducing the words on a public web page is
-> a separate act that performance licensing does not cover. Options: leave
-> the lyrics out and keep the title, or link to a licensed source.
-
-_(pending a decision)_
+The four instrumental pieces have no lyrics. *Lost in the Stars* is listed
+by title only, by Caleb's decision — reproducing Maxwell Anderson's words
+on a public page is a separate act from performing them.
 
 ### If You Could Hie to Kolob — `kolob`
 
-_(pending)_ — text by W. W. Phelps, 1856, public domain. Note which verses
-are sung.
+_Music by Caleb Martin · text by William W. Phelps (1792–1872), adapted; final stanza by Caleb Martin_
+
+To end, is there no . . .
+
+If you could hie to Kolob
+In the twinkling of an eye,
+And then continue onward
+With that same speed to fly,
+Do you think that you could ever,
+Through all eternity,
+Find out the generation
+Where Gods began to be?
+
+Or see the grand beginning,
+Where space did not extend?
+Or view the last creation,
+Where Gods and matter end?
+Methinks the Spirit whispers,
+“No man has found ‘pure space,’
+Nor seen the outside curtains,
+Where nothing has a place.”
+
+There is no end to spirit;
+There is no end to might;
+There is no end to wisdom;
+There is no end to light.
+
+There is no end to glory;
+There is no end to love;
+There is no end to being;
+There is no death above.
+
+There is no end to love,
+There is no end to hope,
+There is no end to joy,
+There is no end to grace,
+There is no end to truth,
+There is no end to song,
+There is no end to change,
+There is no end to right,
+There is no end to rhyme,
+There is no end to time,
+There is no end to . . .
 
 ### Angel or Alien — `angel-or-alien`
 
-_(pending)_
+_Caleb Martin (2026)_
+
+We was there workin’ on the mount’n,
+in the summer of Sixty Nine
+The herd posted up round Jacob’s Peak…
+
+And though this job can be unpleasant,
+What keeps this cowpoke hangin’ on?
+Well it’s a hard and it’s a lonesome life
+Save the little things I see,
+It’s the pits but the joys in the little things I’ve seen!
+
+I’ve seen majestic mesa mornings,
+Where dew drops dare not dry,
+Refracting the resplendence of an opalescent sky!
+
+Have you duetted with a canyon,
+Its walls the sound abound,
+Yippin’ yo-del-oh-del-oh-ay yippee-ky-oh ky-ay,
+
+I’ve seen a drove of steer nine hundred head strong,
+Their hoofbeats pounding out a violent song,
+A flow of flesh and blood and muscle and bone
+One terrible beast like no man ever truly saw!
+
+My congregation grazes on the meadows and the grass,
+My sacraments a sack of meat and half a whiskey glass
+My soul it wears, the body bears these seasons on the range
+Yet a love of life, inner peace in strife,
+rejoice within the change!
+
+Come near to me
+I’ll weave the tale about that fateful eve
+Of an encounter so peculiar ’twould scarcely be believed
+
+We had been workin’ with that restless herd
+For nigh on forty days
+And though there were some spots of strangeness
+It was normal in many ways
+
+Despite the swarms of circling locusts,
+Frightened flocks of fleeing birds
+And the air was sharply thrumming
+With a feeling beyond words,
+
+But when there’s work to do, I’ll turn a blind eye view,
+Anomalies get ignored
+Until the evening falls and darkness calls
+As I slip away to sleep,
+I relish in the sights and the sounds,
+and the little things I’ve seen,
+They gleam, soft sheen, moonbeam,
+  I dream
+
+Roused in the pooling darkness, to answer nature’s call
+Stumbling across the campsite, abathed in stillness pall
+Through frozen voiceless clearings,
+Where time has loosed her grip
+Unmoored and softly stirring, the veil of Earth to slip
+
+Upon the Northern ridge, relieved, I took a step to turn, then stopped:
+Beset upon by feeling I could not discern…
+
+A prickling creeping up the neck observed by gaze unseen,
+A scent of sickly sulfur sweet hot burning gasoline
+A bitter taste of blood and bile rising in the throat
+A keening screaming rising whine of
+Note crashing ’gainst note
+
+Stupefied, all muscles seized, my body dropping low,
+My sight swept o’er yonder plain alit with surreal glow
+To see that
+
+  THING
+
+So terrible, so wonderful
+Blotting out the sky
+Unfolding limbs and spinning wheels, and oh so many eyes
+Shimmering, shaking, groping, gaping
+Reaching, screeching, holding, enfolding
+Lifted up within its grasp, engulfed in ecstasy
+  I See
+
+Eyelids crack through crust to sun
+Throbbing head and bruises to boot
+Bare inside a circle scorched with symbols on the ground
+A count up of the herd reveals that six have disappeared
+And those that do remain their eyes are
+Touched with twisted fear
+
+Confused, shaken, resigned I soldiered on
+Assailed by flashes of those harrowing hours before dawn
+
+Some nights I sit outside, to watch the skies
+Just a seeker, disturbed yet free
+Remembering that Thing, in the sky, till the day that I die
+I carry all the strange and sordid wondrous morbid things
+  That I did See
 
 ### At Last! — `at-last`
 
-_(pending)_
+The vast expanse
+of curving time
+Baked into the bulwarks
+of the basin’s bone-white plane
+
+Smothering, dazzling heat
+a mirage inviting
+
+The zenith has been reached
+the slope spirals to the grave
+
+No time, to rest, at last!
+  Last!
+    Last!
 
 ### SLC Refugee Benefit Concert — `refugee-benefit`
 
-_(pending)_
+_Caleb Martin_
+
+**Verse 1**
+Well, they,
+Said it was fine, you’ll see it just takes time, so
+put your hands together, and pray for rainy weather,
+We’ll divert to, another route, just ignore the alfalfa sprout,
+Forsaken for the cash cow and the plow,
+
+**Chorus**
+So now I’m singing my song at the SLC refugee,
+Benefit concert for dust bowl ecology,
+Singin’ my song at the SLC refugee,
+Singing for you and for me, oh, I’m singing, for you and for me
+
+**Post-chorus**
+You want to Make the salt lake Great again too busy gerrymanderin’
+Instead you socialize the losses and then privatize the prophets
+
+**Verse 2**
+The brine shrimp are dead, the birds all have fled,
+You cut off her arms, didn’t heed natures alarms
+
+**Post-chorus**
+So now the temple has been tempered with a coat of dust and grime
+And you can barely hear the people cry, o’er the data centers deafening whine
+
+**Verse 3**
+The water and gas, were the things to run out first
+So now we’re pulling handcarts, with dirty
+sodas to quench our thirst
+the journey of the pioneers, now plays out in reverse
+The Desert bloom has wilted so goodbye,
+
+But here I am,
+
+**Chorus**
+I’m singing my song at the SLC refugee,
+Benefit concert for dust bowl ecology,
+Singin’ my song at the SLC refugee,
+Singing for you and for me, oh, I’m singing, for you and for me
 
 ### The Walker Weather Sign — `walker-weather-sign`
 
-_(pending)_
+_Music and text by Caleb Martin_
+
+When you wake up in the morning
+And get dressed to greet the day,
+You require an attire that keeps elements at bay,
+And you wonder what the weather will be comin’ your way.
+
+So cast your gaze o’er the downtown
+To the Walker sign standing tall.
+There you’ll find a brightened beacon to alleviate your stress.
+This is how to read what the Walker Center sign says:
+
+Solid blue, skies are too;
+Flashing blue, clouds are due;
+Solid red, rain ahead;
+Flashing red means snow instead.
+
+Since 1953,
+The SLC Walker Weather Sign.
 
 ### At the River — `at-the-river`
 
-_(pending)_ — text by Robert Lowry, 1864, public domain; Ives's setting is
-from 1916. Both clear.
+_Text by Robert Lowry (1826–1899); setting by Charles Ives_
+
+Shall we gather at the river
+Where bright angel feet have trod
+With its crystal tide forever
+Flowing by the throne of God?
+
+Yes, we’ll gather at the river
+The beautiful, the beautiful river
+Shall we gather at the river
+That flows by the throne of God?
 
 ### Day by Day — `day-by-day`
 
-_(pending)_
+Day by day, day by day,
+day by day by day by day,
+
+Oh It’s not a white Christmas, it’s blue.
+I’m stuck at work, and thinking of you
+
+I have no presents,
+but your presence of mind.
+Anticipating, ’til your hands in mine.
+
+The snowflakes and hours drift by,
+then linger on.
+These people aren’t tipping, my grip is
+slowly slipping oh but day by day,
+I know I’ll be with you.
+
+Walking home through the storm,
+elements assail can’t keep warm.
+
+Pushing through the
+
+> The cascade and its answering voices sound together; on the page
+> they are set side by side.
+
+ice   (the ice creeping up)
+  snow   (the snow falling down)
+    wind   (the wind whirling around and around)
+      blow.
+
+See the light on the porch,
+key and lock in the waiting door,
+threshold past and you are home.
+
+Where I’ve got no fireplace,
+no stocking.
+
+Just a heater and wet socks from
+walking home but
+
+day by day,
+
+come what may,
+
+yes, day by day,
+
+I know I’ll be with you.
 
 ### At Rest — `at-rest`
 
-_(pending)_
+The cold embrace
+The final days
+
+Drifting in the dark
+black sky
+without a spark
+
+Infants in infinity
+orphaned by inevitability
+
+Obliterated in the bliss
+at the end of all things
+no pain, no sorrow
+no songs left to sing
+
+At last, at rest.
+
+Oh, please, remember the stars
+  the stars
+    stars stars stars
+      ah ah ah
 
 ## Working notes — not for the printed or published program
 

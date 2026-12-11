@@ -73,9 +73,33 @@ a{color:var(--accent);text-underline-offset:3px}
 .words{
   margin:0 0 var(--s-2);padding:var(--s-3) 0 var(--s-2) var(--s-4);
   border-left:1px solid var(--rule);
-  font-size:1.0625rem;line-height:1.75;color:var(--ink-soft);
-  white-space:pre-line;          /* keeps the poet's line breaks */
+  font-size:1.0625rem;line-height:1.7;color:var(--ink-soft);
 }
+/* Each line is its own block rather than a <br>, so a line can carry its
+   own indent and a long one wraps with a hanging indent instead of
+   pretending to be a new line of verse. */
+.words .ln{display:block;padding-left:1.25em;text-indent:-1.25em}
+.words .i1{padding-left:3em;text-indent:-1.25em}
+.words .i2{padding-left:4.75em;text-indent:-1.25em}
+.words .i3{padding-left:6.5em;text-indent:-1.25em}
+.words .lbl{
+  display:block;margin:0 0 var(--s-1);
+  font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-faint);
+}
+/* The cascade and its answering voices sound together, so they are set
+   together: lead in the left column, the echo beside it. */
+.pairs{
+  display:grid;grid-template-columns:auto 1fr;
+  gap:var(--s-1) var(--s-4);align-items:baseline;
+  margin:0 0 var(--s-4);
+}
+.pairs .a{white-space:nowrap}
+.pairs .a.i1{padding-left:.9em}
+.pairs .a.i2{padding-left:1.8em}
+.pairs .a.i3{padding-left:2.7em}
+.pairs .b{color:var(--ink-faint);font-size:.9375rem}
+.pairs .span2{grid-row:span 2}
 .words p{margin:0 0 var(--s-4)}  /* one <p> per stanza */
 .words p:last-child{margin-bottom:0}
 .words .attrib{font-size:.875rem;font-style:italic;color:var(--ink-faint)}
@@ -203,12 +227,6 @@ footer cite{font-style:italic}
       <p class="by">composed by Kurt Weill</p>
       <p class="f">Voice and piano &middot; 3&prime;35&Prime;</p>
       <p class="c">Caleb Martin &middot; Millie Eaton</p>
-      <details class="lyrics">
-        <summary>Lyrics</summary>
-        <div class="words">
-          <p class="pending">Lyrics coming shortly.</p>
-        </div>
-      </details>
     </li>
     <li class="piece" id="kolob">
       <p class="t">If You Could Hie to Kolob</p>
@@ -218,7 +236,13 @@ footer cite{font-style:italic}
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
-          <p class="pending">Lyrics coming shortly.</p>
+          <p><span class="ln">To end, is there no . . .</span></p>
+          <p><span class="ln">If you could hie to Kolob</span><span class="ln">In the twinkling of an eye,</span><span class="ln">And then continue onward</span><span class="ln">With that same speed to fly,</span><span class="ln">Do you think that you could ever,</span><span class="ln">Through all eternity,</span><span class="ln">Find out the generation</span><span class="ln">Where Gods began to be?</span></p>
+          <p><span class="ln">Or see the grand beginning,</span><span class="ln">Where space did not extend?</span><span class="ln">Or view the last creation,</span><span class="ln">Where Gods and matter end?</span><span class="ln">Methinks the Spirit whispers,</span><span class="ln">“No man has found ‘pure space,’</span><span class="ln">Nor seen the outside curtains,</span><span class="ln">Where nothing has a place.”</span></p>
+          <p><span class="ln">There is no end to spirit;</span><span class="ln">There is no end to might;</span><span class="ln">There is no end to wisdom;</span><span class="ln">There is no end to light.</span></p>
+          <p><span class="ln">There is no end to glory;</span><span class="ln">There is no end to love;</span><span class="ln">There is no end to being;</span><span class="ln">There is no death above.</span></p>
+          <p><span class="ln">There is no end to love,</span><span class="ln">There is no end to hope,</span><span class="ln">There is no end to joy,</span><span class="ln">There is no end to grace,</span><span class="ln">There is no end to truth,</span><span class="ln">There is no end to song,</span><span class="ln">There is no end to change,</span><span class="ln">There is no end to right,</span><span class="ln">There is no end to rhyme,</span><span class="ln">There is no end to time,</span><span class="ln">There is no end to . . .</span></p>
+          <p class="attrib">Music by Caleb Martin · text by William W. Phelps (1792–1872), adapted; final stanza by Caleb Martin</p>
         </div>
       </details>
     </li>
@@ -229,7 +253,26 @@ footer cite{font-style:italic}
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
-          <p class="pending">Lyrics coming shortly.</p>
+          <p><span class="ln">We was there workin’ on the mount’n,</span><span class="ln">in the summer of Sixty Nine</span><span class="ln">The herd posted up round Jacob’s Peak…</span></p>
+          <p><span class="ln">And though this job can be unpleasant,</span><span class="ln">What keeps this cowpoke hangin’ on?</span><span class="ln">Well it’s a hard and it’s a lonesome life</span><span class="ln">Save the little things I see,</span><span class="ln">It’s the pits but the joys in the little things I’ve seen!</span></p>
+          <p><span class="ln">I’ve seen majestic mesa mornings,</span><span class="ln">Where dew drops dare not dry,</span><span class="ln">Refracting the resplendence of an opalescent sky!</span></p>
+          <p><span class="ln">Have you duetted with a canyon,</span><span class="ln">Its walls the sound abound,</span><span class="ln">Yippin’ yo-del-oh-del-oh-ay yippee-ky-oh ky-ay,</span></p>
+          <p><span class="ln">I’ve seen a drove of steer nine hundred head strong,</span><span class="ln">Their hoofbeats pounding out a violent song,</span><span class="ln">A flow of flesh and blood and muscle and bone</span><span class="ln">One terrible beast like no man ever truly saw!</span></p>
+          <p><span class="ln">My congregation grazes on the meadows and the grass,</span><span class="ln">My sacraments a sack of meat and half a whiskey glass</span><span class="ln">My soul it wears, the body bears these seasons on the range</span><span class="ln">Yet a love of life, inner peace in strife,</span><span class="ln">rejoice within the change!</span></p>
+          <p><span class="ln">Come near to me</span><span class="ln">I’ll weave the tale about that fateful eve</span><span class="ln">Of an encounter so peculiar ’twould scarcely be believed</span></p>
+          <p><span class="ln">We had been workin’ with that restless herd</span><span class="ln">For nigh on forty days</span><span class="ln">And though there were some spots of strangeness</span><span class="ln">It was normal in many ways</span></p>
+          <p><span class="ln">Despite the swarms of circling locusts,</span><span class="ln">Frightened flocks of fleeing birds</span><span class="ln">And the air was sharply thrumming</span><span class="ln">With a feeling beyond words,</span></p>
+          <p><span class="ln">But when there’s work to do, I’ll turn a blind eye view,</span><span class="ln">Anomalies get ignored</span><span class="ln">Until the evening falls and darkness calls</span><span class="ln">As I slip away to sleep,</span><span class="ln">I relish in the sights and the sounds,</span><span class="ln">and the little things I’ve seen,</span><span class="ln">They gleam, soft sheen, moonbeam,</span><span class="ln i1">I dream</span></p>
+          <p><span class="ln">Roused in the pooling darkness, to answer nature’s call</span><span class="ln">Stumbling across the campsite, abathed in stillness pall</span><span class="ln">Through frozen voiceless clearings,</span><span class="ln">Where time has loosed her grip</span><span class="ln">Unmoored and softly stirring, the veil of Earth to slip</span></p>
+          <p><span class="ln">Upon the Northern ridge, relieved, I took a step to turn, then stopped:</span><span class="ln">Beset upon by feeling I could not discern…</span></p>
+          <p><span class="ln">A prickling creeping up the neck observed by gaze unseen,</span><span class="ln">A scent of sickly sulfur sweet hot burning gasoline</span><span class="ln">A bitter taste of blood and bile rising in the throat</span><span class="ln">A keening screaming rising whine of</span><span class="ln">Note crashing ’gainst note</span></p>
+          <p><span class="ln">Stupefied, all muscles seized, my body dropping low,</span><span class="ln">My sight swept o’er yonder plain alit with surreal glow</span><span class="ln">To see that</span></p>
+          <p><span class="ln i1">THING</span></p>
+          <p><span class="ln">So terrible, so wonderful</span><span class="ln">Blotting out the sky</span><span class="ln">Unfolding limbs and spinning wheels, and oh so many eyes</span><span class="ln">Shimmering, shaking, groping, gaping</span><span class="ln">Reaching, screeching, holding, enfolding</span><span class="ln">Lifted up within its grasp, engulfed in ecstasy</span><span class="ln i1">I See</span></p>
+          <p><span class="ln">Eyelids crack through crust to sun</span><span class="ln">Throbbing head and bruises to boot</span><span class="ln">Bare inside a circle scorched with symbols on the ground</span><span class="ln">A count up of the herd reveals that six have disappeared</span><span class="ln">And those that do remain their eyes are</span><span class="ln">Touched with twisted fear</span></p>
+          <p><span class="ln">Confused, shaken, resigned I soldiered on</span><span class="ln">Assailed by flashes of those harrowing hours before dawn</span></p>
+          <p><span class="ln">Some nights I sit outside, to watch the skies</span><span class="ln">Just a seeker, disturbed yet free</span><span class="ln">Remembering that Thing, in the sky, till the day that I die</span><span class="ln">I carry all the strange and sordid wondrous morbid things</span><span class="ln i1">That I did See</span></p>
+          <p class="attrib">Caleb Martin (2026)</p>
         </div>
       </details>
     </li>
@@ -251,7 +294,10 @@ footer cite{font-style:italic}
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
-          <p class="pending">Lyrics coming shortly.</p>
+          <p><span class="ln">The vast expanse</span><span class="ln">of curving time</span><span class="ln">Baked into the bulwarks</span><span class="ln">of the basin’s bone-white plane</span></p>
+          <p><span class="ln">Smothering, dazzling heat</span><span class="ln">a mirage inviting</span></p>
+          <p><span class="ln">The zenith has been reached</span><span class="ln">the slope spirals to the grave</span></p>
+          <p><span class="ln">No time, to rest, at last!</span><span class="ln i1">Last!</span><span class="ln i2">Last!</span></p>
         </div>
       </details>
     </li>
@@ -267,7 +313,15 @@ footer cite{font-style:italic}
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
-          <p class="pending">Lyrics coming shortly.</p>
+          <p><span class="lbl">Verse 1</span><span class="ln">Well, they,</span><span class="ln">Said it was fine, you’ll see it just takes time, so</span><span class="ln">put your hands together, and pray for rainy weather,</span><span class="ln">We’ll divert to, another route, just ignore the alfalfa sprout,</span><span class="ln">Forsaken for the cash cow and the plow,</span></p>
+          <p><span class="lbl">Chorus</span><span class="ln">So now I’m singing my song at the SLC refugee,</span><span class="ln">Benefit concert for dust bowl ecology,</span><span class="ln">Singin’ my song at the SLC refugee,</span><span class="ln">Singing for you and for me, oh, I’m singing, for you and for me</span></p>
+          <p><span class="lbl">Post-chorus</span><span class="ln">You want to Make the salt lake Great again too busy gerrymanderin’</span><span class="ln">Instead you socialize the losses and then privatize the prophets</span></p>
+          <p><span class="lbl">Verse 2</span><span class="ln">The brine shrimp are dead, the birds all have fled,</span><span class="ln">You cut off her arms, didn’t heed natures alarms</span></p>
+          <p><span class="lbl">Post-chorus</span><span class="ln">So now the temple has been tempered with a coat of dust and grime</span><span class="ln">And you can barely hear the people cry, o’er the data centers deafening whine</span></p>
+          <p><span class="lbl">Verse 3</span><span class="ln">The water and gas, were the things to run out first</span><span class="ln">So now we’re pulling handcarts, with dirty</span><span class="ln">sodas to quench our thirst</span><span class="ln">the journey of the pioneers, now plays out in reverse</span><span class="ln">The Desert bloom has wilted so goodbye,</span></p>
+          <p><span class="ln">But here I am,</span></p>
+          <p><span class="lbl">Chorus</span><span class="ln">I’m singing my song at the SLC refugee,</span><span class="ln">Benefit concert for dust bowl ecology,</span><span class="ln">Singin’ my song at the SLC refugee,</span><span class="ln">Singing for you and for me, oh, I’m singing, for you and for me</span></p>
+          <p class="attrib">Caleb Martin</p>
         </div>
       </details>
     </li>
@@ -278,7 +332,11 @@ footer cite{font-style:italic}
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
-          <p class="pending">Lyrics coming shortly.</p>
+          <p><span class="ln">When you wake up in the morning</span><span class="ln">And get dressed to greet the day,</span><span class="ln">You require an attire that keeps elements at bay,</span><span class="ln">And you wonder what the weather will be comin’ your way.</span></p>
+          <p><span class="ln">So cast your gaze o’er the downtown</span><span class="ln">To the Walker sign standing tall.</span><span class="ln">There you’ll find a brightened beacon to alleviate your stress.</span><span class="ln">This is how to read what the Walker Center sign says:</span></p>
+          <p><span class="ln">Solid blue, skies are too;</span><span class="ln">Flashing blue, clouds are due;</span><span class="ln">Solid red, rain ahead;</span><span class="ln">Flashing red means snow instead.</span></p>
+          <p><span class="ln">Since 1953,</span><span class="ln">The SLC Walker Weather Sign.</span></p>
+          <p class="attrib">Music and text by Caleb Martin</p>
         </div>
       </details>
     </li>
@@ -290,7 +348,9 @@ footer cite{font-style:italic}
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
-          <p class="pending">Lyrics coming shortly.</p>
+          <p><span class="ln">Shall we gather at the river</span><span class="ln">Where bright angel feet have trod</span><span class="ln">With its crystal tide forever</span><span class="ln">Flowing by the throne of God?</span></p>
+          <p><span class="ln">Yes, we’ll gather at the river</span><span class="ln">The beautiful, the beautiful river</span><span class="ln">Shall we gather at the river</span><span class="ln">That flows by the throne of God?</span></p>
+          <p class="attrib">Text by Robert Lowry (1826–1899); setting by Charles Ives</p>
         </div>
       </details>
     </li>
@@ -301,7 +361,28 @@ footer cite{font-style:italic}
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
-          <p class="pending">Lyrics coming shortly.</p>
+          <p><span class="ln">Day by day, day by day,</span><span class="ln">day by day by day by day,</span></p>
+          <p><span class="ln">Oh It’s not a white Christmas, it’s blue.</span><span class="ln">I’m stuck at work, and thinking of you</span></p>
+          <p><span class="ln">I have no presents,</span><span class="ln">but your presence of mind.</span><span class="ln">Anticipating, ’til your hands in mine.</span></p>
+          <p><span class="ln">The snowflakes and hours drift by,</span><span class="ln">then linger on.</span><span class="ln">These people aren’t tipping, my grip is</span><span class="ln">slowly slipping oh but day by day,</span><span class="ln">I know I’ll be with you.</span></p>
+          <p><span class="ln">Walking home through the storm,</span><span class="ln">elements assail can’t keep warm.</span></p>
+          <p><span class="ln">Pushing through the</span></p>
+          <div class="pairs">
+            <span class="a i0">ice</span>
+            <span class="b">(the ice creeping up)</span>
+            <span class="a i1">snow</span>
+            <span class="b">(the snow falling down)</span>
+            <span class="a i2">wind</span>
+            <span class="b span2">(the wind whirling around and around)</span>
+            <span class="a i3">blow.</span>
+          </div>
+          <p><span class="ln">See the light on the porch,</span><span class="ln">key and lock in the waiting door,</span><span class="ln">threshold past and you are home.</span></p>
+          <p><span class="ln">Where I’ve got no fireplace,</span><span class="ln">no stocking.</span></p>
+          <p><span class="ln">Just a heater and wet socks from</span><span class="ln">walking home but</span></p>
+          <p><span class="ln">day by day,</span></p>
+          <p><span class="ln">come what may,</span></p>
+          <p><span class="ln">yes, day by day,</span></p>
+          <p><span class="ln">I know I’ll be with you.</span></p>
         </div>
       </details>
     </li>
@@ -312,7 +393,12 @@ footer cite{font-style:italic}
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
-          <p class="pending">Lyrics coming shortly.</p>
+          <p><span class="ln">The cold embrace</span><span class="ln">The final days</span></p>
+          <p><span class="ln">Drifting in the dark</span><span class="ln">black sky</span><span class="ln">without a spark</span></p>
+          <p><span class="ln">Infants in infinity</span><span class="ln">orphaned by inevitability</span></p>
+          <p><span class="ln">Obliterated in the bliss</span><span class="ln">at the end of all things</span><span class="ln">no pain, no sorrow</span><span class="ln">no songs left to sing</span></p>
+          <p><span class="ln">At last, at rest.</span></p>
+          <p><span class="ln">Oh, please, remember the stars</span><span class="ln i1">the stars</span><span class="ln i2">stars stars stars</span><span class="ln i3">ah ah ah</span></p>
         </div>
       </details>
     </li>
