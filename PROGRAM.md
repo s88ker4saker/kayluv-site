@@ -293,32 +293,26 @@ No time, to rest, at last!
 
 _Caleb Martin_
 
-**Verse 1**
 Well, they,
 Said it was fine, you’ll see it just takes time, so
 put your hands together, and pray for rainy weather,
 We’ll divert to, another route, just ignore the alfalfa sprout,
 Forsaken for the cash cow and the plow,
 
-**Chorus**
 So now I’m singing my song at the SLC refugee,
 Benefit concert for dust bowl ecology,
 Singin’ my song at the SLC refugee,
 Singing for you and for me, oh, I’m singing, for you and for me
 
-**Post-chorus**
 You want to Make the salt lake Great again too busy gerrymanderin’
 Instead you socialize the losses and then privatize the prophets
 
-**Verse 2**
 The brine shrimp are dead, the birds all have fled,
 You cut off her arms, didn’t heed natures alarms
 
-**Post-chorus**
 So now the temple has been tempered with a coat of dust and grime
 And you can barely hear the people cry, o’er the data centers deafening whine
 
-**Verse 3**
 The water and gas, were the things to run out first
 So now we’re pulling handcarts, with dirty
 sodas to quench our thirst
@@ -327,7 +321,6 @@ The Desert bloom has wilted so goodbye,
 
 But here I am,
 
-**Chorus**
 I’m singing my song at the SLC refugee,
 Benefit concert for dust bowl ecology,
 Singin’ my song at the SLC refugee,
