@@ -52,7 +52,7 @@ Two cellos — Aryanna Becerra, Naomi Martin
 ca. 3′
 
 **9. SLC Refugee Benefit Concert**
-Voice and guitar — Caleb Martin, *guitarist TBC*
+Voice and banjo — Caleb Martin, Bentelou
 ca. 2′30″
 
 **10. The Walker Weather Sign**
@@ -102,7 +102,7 @@ student Brian Flores.*
 - **Millie Eaton** — piano
 - **Caleb Martin** — voice
 - **Dorian Dillon** — voice (*At Last!*)
-- *Guitarist — TBC* (*SLC Refugee Benefit Concert*)
+- **Bentelou** — banjo (*SLC Refugee Benefit Concert*)
 
 ---
 
@@ -452,5 +452,9 @@ Oh, please, remember the stars
 - **Brian Flores is credited with one surname by his own request.** His
   full name is Brian Flores Rodriguez; he asked for "Brian Flores" and
   wrote the preparation credit line himself. Do not expand it.
-- **Still outstanding:** the guitarist, and durations for the Organ
-  Overture and Great Is Thy Faithfulness.
+- **The SLC Refugee Benefit Concert is voice and banjo, not guitar.**
+  Bentelou plays it, credited with one name. The printed program of
+  2026-12-11 is authoritative on both points; an earlier draft here said
+  "voice and guitar," which was wrong.
+- **Still outstanding:** durations for the Organ Overture and Great Is
+  Thy Faithfulness.
