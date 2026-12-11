@@ -46,6 +46,50 @@ main{
 a{color:var(--accent);text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
+/* ---- lyrics ----
+ * A native <details> per piece: no JS needed to open one, keyboard and
+ * screen-reader behaviour for free, and the running order stays scannable
+ * with everything shut. All of it on this one page on purpose — a tap in
+ * a stone building with no bars should not need a second request.
+ */
+.piece{scroll-margin-top:var(--s-5)}
+.lyrics{margin:var(--s-3) 0 0}
+.lyrics>summary{
+  display:inline-flex;align-items:center;gap:var(--s-2);
+  /* a dark hall and a moving target: keep the tap area at 44px */
+  min-height:44px;padding:var(--s-2) 0;
+  font-size:.9375rem;color:var(--accent);
+  cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent;
+}
+.lyrics>summary::-webkit-details-marker{display:none}
+.lyrics>summary::before{
+  content:"";width:0;height:0;
+  border-left:6px solid currentColor;
+  border-top:4px solid transparent;border-bottom:4px solid transparent;
+  transition:transform 160ms ease;
+}
+.lyrics[open]>summary::before{transform:rotate(90deg)}
+.lyrics>summary:hover{text-decoration:underline}
+.words{
+  margin:0 0 var(--s-2);padding:var(--s-3) 0 var(--s-2) var(--s-4);
+  border-left:1px solid var(--rule);
+  font-size:1.0625rem;line-height:1.75;color:var(--ink-soft);
+  white-space:pre-line;          /* keeps the poet's line breaks */
+}
+.words p{margin:0 0 var(--s-4)}  /* one <p> per stanza */
+.words p:last-child{margin-bottom:0}
+.words .attrib{font-size:.875rem;font-style:italic;color:var(--ink-faint)}
+.pending{color:var(--ink-faint);font-style:italic}
+@media (prefers-reduced-motion:reduce){.lyrics>summary::before{transition:none}}
+
+.expand-wrap{margin:var(--s-6) 0 calc(var(--s-6) * -1 + var(--s-4));text-align:center}
+.expand-btn{
+  min-height:44px;padding:var(--s-2) var(--s-4);
+  background:none;border:1px solid var(--rule);border-radius:2px;
+  font-family:inherit;font-size:.9375rem;color:var(--accent);cursor:pointer;
+}
+.expand-btn:hover{border-color:var(--accent)}
+
 /* ---- masthead ---- */
 .lockup{display:block;width:min(100%,19rem);margin:0 auto var(--s-4)}
 .sub{margin:0;text-align:center;font-size:1rem;color:var(--ink-soft)}
@@ -138,34 +182,56 @@ footer cite{font-style:italic}
 
   <p class="note-line">All pieces composed by Caleb Martin except where otherwise noted.</p>
 
+  <p class="expand-wrap">
+    <button type="button" id="expand-all" class="expand-btn" aria-pressed="false" hidden>Expand all lyrics</button>
+  </p>
+
   <h2 class="part">Part One</h2>
   <ol>
-    <li class="piece">
+    <li class="piece" id="organ-overture">
       <p class="t">Organ Overture</p>
       <p class="f">Organ</p>
       <p class="c">Scott Mills</p>
     </li>
-    <li class="piece">
+    <li class="piece" id="let-there-be-light">
       <p class="t">Let There Be Light</p>
       <p class="f">Saxophone quartet &middot; ca. 7&prime;</p>
       <p class="c">Avery Zeman &middot; Charlotte Smith &middot; Ayden Smith &middot; Jacob Struyk</p>
     </li>
-    <li class="piece">
+    <li class="piece" id="lost-in-the-stars">
       <p class="t">Lost in the Stars</p>
       <p class="by">composed by Kurt Weill</p>
       <p class="f">Voice and piano &middot; 3&prime;35&Prime;</p>
       <p class="c">Caleb Martin &middot; Millie Eaton</p>
+      <details class="lyrics">
+        <summary>Lyrics</summary>
+        <div class="words">
+          <p class="pending">Lyrics coming shortly.</p>
+        </div>
+      </details>
     </li>
-    <li class="piece">
+    <li class="piece" id="kolob">
       <p class="t">If You Could Hie to Kolob</p>
       <p class="by">text by W. W. Phelps</p>
       <p class="f">Barbershop quartet &middot; ca. 3&prime;</p>
       <p class="c">Dillan Burnett &middot; Liam Mackle &middot; Caleb Martin &middot; Jackson Fowers</p>
+      <details class="lyrics">
+        <summary>Lyrics</summary>
+        <div class="words">
+          <p class="pending">Lyrics coming shortly.</p>
+        </div>
+      </details>
     </li>
-    <li class="piece">
+    <li class="piece" id="angel-or-alien">
       <p class="t">Angel or Alien</p>
       <p class="f">Voice and piano &middot; ca. 9&prime;</p>
       <p class="c">Caleb Martin &middot; Millie Eaton</p>
+      <details class="lyrics">
+        <summary>Lyrics</summary>
+        <div class="words">
+          <p class="pending">Lyrics coming shortly.</p>
+        </div>
+      </details>
     </li>
   </ol>
 
@@ -173,46 +239,82 @@ footer cite{font-style:italic}
 
   <h2 class="part">Part Two</h2>
   <ol start="6" style="counter-reset:piece 5">
-    <li class="piece">
+    <li class="piece" id="great-is-thy-faithfulness">
       <p class="t">Great Is Thy Faithfulness</p>
       <p class="f">Saxophone quartet</p>
       <p class="c">Avery Zeman &middot; Charlotte Smith &middot; Ayden Smith &middot; Jacob Struyk</p>
     </li>
-    <li class="piece">
+    <li class="piece" id="at-last">
       <p class="t">At Last!</p>
       <p class="f">Voice and piano &middot; ca. 3&prime;30&Prime;</p>
       <p class="c">Dorian Dillon &middot; Millie Eaton</p>
+      <details class="lyrics">
+        <summary>Lyrics</summary>
+        <div class="words">
+          <p class="pending">Lyrics coming shortly.</p>
+        </div>
+      </details>
     </li>
-    <li class="piece">
+    <li class="piece" id="crickets-and-the-gulls">
       <p class="t">Crickets and the Gulls</p>
       <p class="f">Two cellos &middot; ca. 3&prime;</p>
       <p class="c">Aryanna Becerra &middot; Naomi Martin</p>
     </li>
-    <li class="piece">
+    <li class="piece" id="refugee-benefit">
       <p class="t">SLC Refugee Benefit Concert</p>
       <p class="f">Voice and guitar &middot; ca. 2&prime;30&Prime;</p>
       <p class="c">Caleb Martin</p>
+      <details class="lyrics">
+        <summary>Lyrics</summary>
+        <div class="words">
+          <p class="pending">Lyrics coming shortly.</p>
+        </div>
+      </details>
     </li>
-    <li class="piece">
+    <li class="piece" id="walker-weather-sign">
       <p class="t">The Walker Weather Sign</p>
       <p class="f">Barbershop quartet &middot; 1&prime;50&Prime;</p>
       <p class="c">Dillan Burnett &middot; Liam Mackle &middot; Caleb Martin &middot; Jackson Fowers</p>
+      <details class="lyrics">
+        <summary>Lyrics</summary>
+        <div class="words">
+          <p class="pending">Lyrics coming shortly.</p>
+        </div>
+      </details>
     </li>
-    <li class="piece">
+    <li class="piece" id="at-the-river">
       <p class="t">At the River</p>
       <p class="by">composed by Charles Ives</p>
       <p class="f">Voice and piano &middot; ca. 2&prime;15&Prime;</p>
       <p class="c">Caleb Martin &middot; Millie Eaton</p>
+      <details class="lyrics">
+        <summary>Lyrics</summary>
+        <div class="words">
+          <p class="pending">Lyrics coming shortly.</p>
+        </div>
+      </details>
     </li>
-    <li class="piece">
+    <li class="piece" id="day-by-day">
       <p class="t">Day by Day</p>
       <p class="f">Barbershop quartet &middot; ca. 2&prime;30&Prime;</p>
       <p class="c">Dillan Burnett &middot; Liam Mackle &middot; Caleb Martin &middot; Jackson Fowers</p>
+      <details class="lyrics">
+        <summary>Lyrics</summary>
+        <div class="words">
+          <p class="pending">Lyrics coming shortly.</p>
+        </div>
+      </details>
     </li>
-    <li class="piece">
+    <li class="piece" id="at-rest">
       <p class="t">At Rest</p>
       <p class="f">Voice and piano &middot; ca. 5&prime;</p>
       <p class="c">Caleb Martin &middot; Millie Eaton</p>
+      <details class="lyrics">
+        <summary>Lyrics</summary>
+        <div class="words">
+          <p class="pending">Lyrics coming shortly.</p>
+        </div>
+      </details>
     </li>
   </ol>
 
@@ -272,5 +374,42 @@ footer cite{font-style:italic}
 
 </main>
 <script src="/js/signup.js" defer></script>
+<script>
+/*
+ * Progressive enhancement only. With JS off you still get the whole
+ * program and every lyric — <details> opens on its own. This adds two
+ * things: a deep link like /program#at-rest opens that piece's lyrics,
+ * and one control to open them all for reading straight through.
+ */
+(function () {
+  "use strict";
+
+  function openFromHash() {
+    var id = location.hash.slice(1);
+    if (!id) return;
+    var li = document.getElementById(id);
+    if (!li) return;
+    var d = li.querySelector("details.lyrics");
+    if (d) d.open = true;
+    li.scrollIntoView({ block: "start" });
+  }
+
+  var all = Array.prototype.slice.call(document.querySelectorAll("details.lyrics"));
+  var toggle = document.getElementById("expand-all");
+
+  if (toggle && all.length) {
+    toggle.hidden = false;
+    toggle.addEventListener("click", function () {
+      var opening = toggle.getAttribute("aria-pressed") !== "true";
+      all.forEach(function (d) { d.open = opening; });
+      toggle.setAttribute("aria-pressed", String(opening));
+      toggle.textContent = opening ? "Collapse all lyrics" : "Expand all lyrics";
+    });
+  }
+
+  window.addEventListener("hashchange", openFromHash);
+  openFromHash();
+})();
+</script>
 </body>
 </html>

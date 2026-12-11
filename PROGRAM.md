@@ -114,6 +114,59 @@ University of Utah, awarded to Caleb Martin.
 
 ---
 
+## Lyrics
+
+These exist for the digital program only — the printed one stays small.
+Each heading's slug is the anchor the page uses, so `/program#at-rest`
+opens that piece's lyrics directly. Keep the slugs stable once the QR
+codes are printed.
+
+Blank stanzas are preserved; one blank line between stanzas.
+
+### Lost in the Stars — `lost-in-the-stars`
+
+> **Rights check needed before this one is published.** Music by Kurt Weill
+> (d. 1950), lyric by Maxwell Anderson (d. 1959), from the 1949 musical.
+> Performing it is one thing; reproducing the words on a public web page is
+> a separate act that performance licensing does not cover. Options: leave
+> the lyrics out and keep the title, or link to a licensed source.
+
+_(pending a decision)_
+
+### If You Could Hie to Kolob — `kolob`
+
+_(pending)_ — text by W. W. Phelps, 1856, public domain. Note which verses
+are sung.
+
+### Angel or Alien — `angel-or-alien`
+
+_(pending)_
+
+### At Last! — `at-last`
+
+_(pending)_
+
+### SLC Refugee Benefit Concert — `refugee-benefit`
+
+_(pending)_
+
+### The Walker Weather Sign — `walker-weather-sign`
+
+_(pending)_
+
+### At the River — `at-the-river`
+
+_(pending)_ — text by Robert Lowry, 1864, public domain; Ives's setting is
+from 1916. Both clear.
+
+### Day by Day — `day-by-day`
+
+_(pending)_
+
+### At Rest — `at-rest`
+
+_(pending)_
+
 ## Working notes — not for the printed or published program
 
 - **Thirteen pieces, eleven of them new.** The two covers are *Lost in the
