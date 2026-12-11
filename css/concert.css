@@ -217,18 +217,26 @@ h1 img{display:block;width:100%;margin:0 auto}
 .manicule{font-size:1.22em;line-height:1;vertical-align:-.07em;margin-right:var(--s-1)}
 .opening-actions{margin-top:var(--s-7)}
 .stream-line{margin:var(--s-2) 0 0}
-/* Carries a standing underline so it reads as a link at rest, not only
-   on hover — the same signal the lyric uses. */
+/* The sentence carries no rule of its own: underlining all of it made the
+   wrapped line read as a divider and told nobody where to tap. The word
+   HERE wears the underline instead, while the whole sentence stays the
+   link — descriptive for a screen reader, and a tap target the full
+   width of the line. */
 .stream-line .more-link{
   font-size:var(--t-sm);
-  /* text-decoration, not a border: the line wraps, and a border would
-     draw one rule under the whole block instead of under each line. */
-  text-decoration:underline;
-  text-decoration-color:rgba(240,232,220,.45);
-  text-decoration-thickness:1px;
-  text-underline-offset:4px;
+  text-decoration:none;
 }
-.stream-line .more-link:hover,.stream-line .more-link:focus-visible{text-decoration-color:var(--gold)}
+.stream-line .here{
+  font-weight:700;letter-spacing:.04em;color:var(--cream-bright);
+  text-decoration:underline;
+  text-decoration-color:currentColor;
+  text-decoration-thickness:1.5px;
+  text-underline-offset:4px;
+  transition:color var(--dur) var(--ease);
+}
+.stream-line .more-link:hover .here,
+.stream-line .more-link:focus-visible .here{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){.stream-line .here{transition:none}}
 
 /* ----------------------------------------------------------------- TAIL */
 .tail{
