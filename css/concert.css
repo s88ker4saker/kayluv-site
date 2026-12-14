@@ -225,12 +225,31 @@ h1 img{display:block;width:100%;margin:0 auto}
    HERE wears the underline instead, while the whole sentence stays the
    link — descriptive for a screen reader, and a tap target the full
    width of the line. */
+/* Red is the title's colour, but the title sits on pale sky and this sits
+   on dark rock: measured, #C6181E is 1.27:1 against the painting here —
+   less legible than the cream it replaced. So it takes the lockup's own
+   construction, red carried on a cream halo rather than a dark one, which
+   measures 4.62:1. The halo is the page's, one stop heavier for the
+   darker ground. */
 .stream-line .more-link{
   font-size:var(--t-md);
   text-decoration:none;
+  color:var(--red);
+  text-shadow:
+    0 0 4px rgba(240,232,220,1),
+    0 0 10px rgba(240,232,220,.98),
+    0 0 20px rgba(240,232,220,.75);
+}
+.stream-line .more-link:hover,
+.stream-line .more-link:focus-visible{
+  color:var(--red-deep,#9E1218);
+  text-shadow:
+    0 0 4px rgba(240,232,220,1),
+    0 0 12px rgba(240,232,220,1),
+    0 0 26px rgba(247,178,164,.85);
 }
 .stream-line .here{
-  font-weight:700;letter-spacing:.04em;color:var(--cream-bright);
+  font-weight:700;letter-spacing:.04em;color:inherit;
   text-decoration:underline;
   text-decoration-color:currentColor;
   text-decoration-thickness:1.5px;
