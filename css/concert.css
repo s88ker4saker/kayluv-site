@@ -216,14 +216,17 @@ h1 img{display:block;width:100%;margin:0 auto}
 }
 .manicule{font-size:1.22em;line-height:1;vertical-align:-.07em;margin-right:var(--s-1)}
 .opening-actions{margin-top:var(--s-7)}
-.stream-line{margin:var(--s-2) 0 0}
+/* The concert has happened, so the recording is the thing to do here and
+   the dialog is the footnote. The watch link leads and is a step up the
+   ramp; More about the concert keeps body size below it. */
+.stream-line{margin:0 0 var(--s-4)}
 /* The sentence carries no rule of its own: underlining all of it made the
    wrapped line read as a divider and told nobody where to tap. The word
    HERE wears the underline instead, while the whole sentence stays the
    link — descriptive for a screen reader, and a tap target the full
    width of the line. */
 .stream-line .more-link{
-  font-size:var(--t-sm);
+  font-size:var(--t-md);
   text-decoration:none;
 }
 .stream-line .here{
