@@ -1,7 +1,8 @@
 /*
  * Countdown to the concert, counted in America/Denver wherever the
  * visitor happens to be. It never shows zero or a negative number: day 0
- * has its own note and from Dec 12 the section becomes a thank-you.
+ * has its own note, and from Dec 12 the section becomes a thank-you —
+ * note-thanks.webp, which is the state the page rests in now.
  *
  * Caleb photographs a hand-painted sticky note for each day. PHOTO_DAYS
  * lists the ones that exist; any day not listed falls back to the drawn
@@ -37,9 +38,11 @@
     note.classList.toggle("is-text", !!isText);
   }
 
-  function showPhoto(days, alt) {
-    photo.src = "/assets/notes/note-" + days + ".webp";
-    photo.alt = alt || (days + (days === 1 ? " day" : " days") + " until the concert");
+  function showPhoto(name, alt) {
+    // `name` is a day number or a word; both name a file in assets/notes.
+    photo.onerror = function () { showDrawn("", "Thank you.", true); };
+    photo.src = "/assets/notes/note-" + name + ".webp";
+    photo.alt = alt || (name + (name === 1 ? " day" : " days") + " until the concert");
     photo.hidden = false;
     note.hidden = true;
     label.hidden = true;   // the photo says it in Caleb's own hand
@@ -62,7 +65,12 @@
       }
       addProgramLink();
     } else {
-      showDrawn("", "Thank you.", true);
+      // After the concert the note is Caleb's thank-you, in his own hand.
+      if (photo) {
+        showPhoto("thanks", "Thank you. See you all soon.");
+      } else {
+        showDrawn("", "Thank you.", true);
+      }
       addProgramLink();
     }
   }
