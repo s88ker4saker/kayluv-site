@@ -207,6 +207,14 @@ h1 img{display:block;width:100%;margin:0 auto}
   color:var(--cream);text-shadow:var(--halo-dark);
 }
 .song-caption{margin:var(--s-2) 0 0}
+/* Closes the Day by Day block off from the links below it. Centred, short
+   and faint: a breath, not a border. */
+.focus-rule{
+  width:min(12rem,46%);height:0;
+  margin:var(--s-6) auto 0;border:0;
+  border-top:1px solid rgba(240,232,220,.30);
+  box-shadow:0 1px 3px rgba(18,14,12,.55);
+}
 .song-caption em{border-bottom:1px solid rgba(240,232,220,.28);padding-bottom:2px}
 .song-caption:hover,.song-caption:focus-visible,
 .more-link:hover,.more-link:focus-visible{color:var(--gold)}
@@ -215,7 +223,7 @@ h1 img{display:block;width:100%;margin:0 auto}
   text-shadow:var(--halo-dark),0 0 8px rgba(240,168,0,.7),0 0 17px rgba(232,92,16,.38);
 }
 .manicule{font-size:1.22em;line-height:1;vertical-align:-.07em;margin-right:var(--s-1)}
-.opening-actions{margin-top:var(--s-7)}
+.opening-actions{margin-top:var(--s-5)}
 /* The concert has happened, so the recording is the thing to do here and
    the dialog is the footnote. The watch link leads and is a step up the
    ramp; More about the concert keeps body size below it. */
@@ -225,28 +233,30 @@ h1 img{display:block;width:100%;margin:0 auto}
    HERE wears the underline instead, while the whole sentence stays the
    link — descriptive for a screen reader, and a tap target the full
    width of the line. */
-/* Red is the title's colour, but the title sits on pale sky and this sits
-   on dark rock: measured, #C6181E is 1.27:1 against the painting here —
-   less legible than the cream it replaced. So it takes the lockup's own
-   construction, red carried on a cream halo rather than a dark one, which
-   measures 4.62:1. The halo is the page's, one stop heavier for the
-   darker ground. */
+/* Red on dark rock is 1.27:1 — unreadable — so the red is carried on a
+   halo, as the title lockup carries it on a cream outline. The halo is
+   gold rather than white. Brand gold #F0A800 behind red measures only
+   2.90:1, just under the 3:1 large-text bar, so the core is a lighter
+   gold that clears it at 4.12:1 and the brand gold does the outer bloom,
+   where it is read as light rather than as ground. */
 .stream-line .more-link{
   font-size:var(--t-md);
   text-decoration:none;
   color:var(--red);
   text-shadow:
-    0 0 4px rgba(240,232,220,1),
-    0 0 10px rgba(240,232,220,.98),
-    0 0 20px rgba(240,232,220,.75);
+    0 0 4px rgba(250,211,114,1),
+    0 0 11px rgba(250,211,114,.95),
+    0 0 22px rgba(240,168,0,.8),
+    0 0 38px rgba(232,92,16,.45);
 }
 .stream-line .more-link:hover,
 .stream-line .more-link:focus-visible{
-  color:var(--red-deep,#9E1218);
+  color:#9E1218;
   text-shadow:
-    0 0 4px rgba(240,232,220,1),
-    0 0 12px rgba(240,232,220,1),
-    0 0 26px rgba(247,178,164,.85);
+    0 0 4px rgba(252,224,154,1),
+    0 0 14px rgba(250,211,114,1),
+    0 0 30px rgba(240,168,0,.95),
+    0 0 52px rgba(232,92,16,.6);
 }
 .stream-line .here{
   font-weight:700;letter-spacing:.04em;color:inherit;
