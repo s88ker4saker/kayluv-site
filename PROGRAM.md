@@ -17,6 +17,7 @@ All pieces composed by Caleb Martin except where otherwise noted.
 
 **1. Organ Overture**
 Organ — Scott Mills
+ca. 8′
 *Variations on themes from the pieces in the concert.*
 
 **2. Let There Be Light**
@@ -29,7 +30,7 @@ Voice and piano — Caleb Martin, Millie Eaton
 
 **4. If You Could Hie to Kolob** — *text by W. W. Phelps*
 Barbershop quartet — Burnett · Mackle · Martin · Fowers
-ca. 3′
+ca. 5′
 
 **5. Angel or Alien**
 Voice and piano — Caleb Martin, Millie Eaton
@@ -41,15 +42,16 @@ ca. 9′
 
 **6. Great Is Thy Faithfulness**
 Saxophone quartet — Zeman · Smith · Smith · Struyk
+ca. 4′30″
 *duration TBC*
 
 **7. At Last!**
 Voice and piano — Dorian Dillon, Millie Eaton
-ca. 3′30″
+ca. 4′
 
 **8. Crickets and the Gulls**
 Two cellos — Aryanna Becerra, Naomi Martin
-ca. 3′
+ca. 6′30″
 
 **9. SLC Refugee Benefit Concert**
 Voice and banjo — Caleb Martin, Bentelou
@@ -57,7 +59,7 @@ ca. 2′30″
 
 **10. The Walker Weather Sign**
 Barbershop quartet — Burnett · Mackle · Martin · Fowers
-1′50″
+ca. 2′
 
 **11. At the River** — *composed by Charles Ives*
 Voice and piano — Caleb Martin, Millie Eaton
@@ -65,11 +67,11 @@ ca. 2′15″
 
 **12. Day by Day**
 Barbershop quartet — Burnett · Mackle · Martin · Fowers
-ca. 2′30″
+ca. 3′
 
 **13. At Rest**
 Voice and piano — Caleb Martin, Millie Eaton
-ca. 5′
+ca. 4′
 
 *Approximate running time, excluding the two pieces still to be timed:
 52 minutes plus intermission.*
@@ -456,5 +458,15 @@ Oh, please, remember the stars
   Bentelou plays it, credited with one name. The printed program of
   2026-12-11 is authoritative on both points; an earlier draft here said
   "voice and guitar," which was wrong.
-- **Still outstanding:** durations for the Organ Overture and Great Is
-  Thy Faithfulness.
+- **Durations are as performed**, from Caleb's own timings of the recording
+  (2026-12-14), rounded to the nearest 30 seconds so the programme reads in
+  one unit. Every one is within 15 seconds of what was played. Two
+  exceptions: Lost in the Stars keeps its exact 3′35″ because it was not
+  performed, and At the River keeps ca. 2′15″ because no timing was taken.
+- **Lost in the Stars is not in the recording**, for copyright: Weill's work
+  is still in copyright. The piece stays on the programme — the programme is
+  the record of the evening, and the printed copies list it at №3 — with a
+  note on the page instead.
+- **/program is indexable** as of 2026-12-14. The noindex was right while
+  this was an event page; now the page holds the lyrics and being findable
+  is the point.

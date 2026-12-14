@@ -63,7 +63,7 @@ body{
     rgba(240,232,220,.14) 26%,
     rgba(240,232,220,0) 48%);
 }
-.titleblock,.focus,.opening-actions{
+.titleblock,.focus,.opening-actions,.opening-aside{
   position:relative;z-index:1;width:100%;max-width:var(--w-column);
 }
 
@@ -223,11 +223,16 @@ h1 img{display:block;width:100%;margin:0 auto}
   text-shadow:var(--halo-dark),0 0 8px rgba(240,168,0,.7),0 0 17px rgba(232,92,16,.38);
 }
 .manicule{font-size:1.22em;line-height:1;vertical-align:-.07em;margin-right:var(--s-1)}
-.opening-actions{margin-top:var(--s-5)}
 /* The concert has happened, so the recording is the thing to do here and
-   the dialog is the footnote. The watch link leads and is a step up the
-   ramp; More about the concert keeps body size below it. */
-.stream-line{margin:0 0 var(--s-4)}
+   the dialog is a footnote at the foot of the page. The two live actions
+   pair under the title: the watch link a step up the ramp, Read the
+   program at body size directly beneath it. */
+.opening-actions{margin-top:var(--s-2)}
+.stream-line{margin:0}
+.program-line{margin:var(--s-3) 0 0}
+.program-line .note-link{margin-top:0}
+.opening-aside{margin-top:var(--s-5)}
+.opening-aside .more-link{font-size:var(--t-sm)}
 /* The sentence carries no rule of its own: underlining all of it made the
    wrapped line read as a divider and told nobody where to tap. The word
    HERE wears the underline instead, while the whole sentence stays the
@@ -350,11 +355,6 @@ button[type="submit"][disabled]{opacity:.6;cursor:default}
 .d-facts p{margin:0 0 var(--s-1)}
 .f-date{font-size:var(--t-md);font-weight:700}
 .f-venue{margin-top:var(--s-3) !important}
-.f-parking{margin-top:var(--s-2) !important;font-size:var(--t-sm);color:rgba(243,235,223,.86)}
-.f-free{
-  margin-top:var(--s-3) !important;
-  font-variant:small-caps;letter-spacing:.06em;color:var(--salmon);
-}
 
 /* One heading treatment inside dialogs, used for every section label. */
 .d-head{

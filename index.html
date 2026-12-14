@@ -4,25 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mythmaking of Deseret — Kayluv</title>
-<meta name="description" content="Mythmaking of Deseret: the Senior Composition Concert of Caleb Martin. Friday, December 11, 2026, 7:30 PM at First United Methodist Church, Salt Lake City. Free admission.">
+<meta name="description" content="Mythmaking of Deseret: the Senior Composition Concert of Caleb Martin. Eleven new works on life, legend, and myth in Deseret, recorded live in Salt Lake City. Watch the full concert and read the program with lyrics.">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mythmaking of Deseret">
-<meta property="og:description" content="The Senior Composition Concert of Caleb Martin. Friday, December 11, 2026, 7:30 PM. First United Methodist Church, Salt Lake City. Free admission.">
-<meta property="og:image" content="https://kayluvpresents.com/assets/og-card.jpg">
+<meta property="og:description" content="The Senior Composition Concert of Caleb Martin. Eleven new works on life, legend, and myth in Deseret. Watch the full concert, and read the program with lyrics.">
+<meta property="og:image" content="https://kayluvpresents.com/assets/og-card.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mythmaking of Deseret over Thomas Moran's painting of the Great Salt Lake. Friday, December 11, 2026 at 7:30 PM, First United Methodist Church, Salt Lake City.">
+<meta property="og:image:alt" content="Mythmaking of Deseret, in red, over Thomas Moran's painting of the Great Salt Lake.">
 <meta property="og:site_name" content="Kayluv">
 <meta property="og:url" content="https://kayluvpresents.com/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://kayluvpresents.com/assets/og-card.jpg">
+<meta name="twitter:image" content="https://kayluvpresents.com/assets/og-card.jpg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="/css/tokens.css?v=1797281726">
-<link rel="stylesheet" href="/css/concert.css?v=1797281726">
+<link rel="stylesheet" href="/css/tokens.css?v=1797283213">
+<link rel="stylesheet" href="/css/concert.css?v=1797283213">
 </head>
 <body>
 
@@ -42,6 +42,15 @@
       <h1><img src="/assets/title-lockup.svg" alt="Mythmaking of Deseret"></h1>
       <p class="subtitle">The Senior Composition Concert of Caleb Martin</p>
       <p class="tagline"><em>or,</em> How I Learned to Love Utah</p>
+    </div>
+
+    <!-- The concert has happened, so these two are why anyone is here now:
+         watch it, or read the words. They sit together, directly under the
+         title, where they are seen without scrolling. Read the program is
+         markup rather than JS-injected, so it survives a script failure. -->
+    <div class="opening-actions">
+      <p class="stream-line"><a class="more-link" href="https://youtu.be/PbYafF6p0vM" rel="noopener">Missed it? Watch the full concert <span class="here">HERE</span></a></p>
+      <p class="program-line"><a class="note-link" id="program-link" href="/program">Read the program &rarr;</a></p>
     </div>
 
     <div class="focus">
@@ -92,14 +101,9 @@
     <!-- A thematic break: the song ends here, the links begin below. -->
     <hr class="focus-rule">
 
-    <div class="opening-actions">
-      <!-- Same interaction language as everything else: plain type that
-           warms to gold. Now points at the recording itself, on Caleb's
-           own channel — not FUMC's, which is where the live stream ran.
-           The whole sentence stays the link, so its accessible name is
-           descriptive and the tap target is the full line; only HERE is
-           underlined, so the eye lands on where to tap. -->
-      <p class="stream-line"><a class="more-link" href="https://youtu.be/TVg8nA0-8n8" rel="noopener">Missed it? Watch the full concert <span class="here">HERE</span></a></p>
+    <!-- Now the footnote: its contents are a past evening's logistics. Kept
+         for the record and for the piece list, sized and placed to match. -->
+    <div class="opening-aside">
       <!-- A printer's manicule, the 19th-century device for "look here",
            instead of a capsule button. Same interaction language as the
            lyric: warm type means you can touch it. VS15 keeps the glyph
@@ -108,6 +112,7 @@
         <span class="manicule" aria-hidden="true">&#x261E;&#xFE0E;</span>More about the concert
       </button>
     </div>
+
 
   </section>
 
@@ -133,20 +138,20 @@
   <button type="button" class="dialog-close" data-close aria-label="Close">&times;</button>
   <h2 id="more-title">Mythmaking of Deseret.</h2>
 
+  <!-- Once the practical details a visitor needed in advance; now the
+       record of an evening that happened. Doors, parking and admission
+       went with the date they mattered on. -->
   <div class="d-facts">
-    <p class="f-date">Friday, December 11, 2026</p>
-    <p>7:30 PM &middot; Doors at 7:00</p>
+    <p class="f-date">Premiered Friday, December&nbsp;11, 2026</p>
     <p class="f-venue">First United Methodist Church<br>Salt Lake City</p>
-    <p class="f-parking">Parking at 165&nbsp;S&nbsp;200&nbsp;E</p>
-  <p class="f-free">Free Admission</p>
   </div>
 
   <p class="d-lead">Eleven new works exploring life, legend, and myth in Deseret.</p>
 
-  <p class="d-head">Featuring performances from:</p>
+  <p class="d-head">Scored for:</p>
   <p class="d-roster">organ &middot; saxophone quartet &middot; barbershop quartet<br>
      voice and piano &middot; cellos and electronics<br>
-     voice and guitar</p>
+     voice and banjo</p>
 
   <p class="d-head">Also featuring:</p>
   <p class="d-roster">Mormon pioneers &middot; miracle seagulls<br>
@@ -157,7 +162,7 @@
      &amp; the birth and death of the universe</p>
 
 
-  <h3>Link to program</h3>
+  <h3>Program &amp; lyrics</h3>
   <p class="d-url"><a href="/program">kayluvpresents.com/program</a></p>
 
   <p class="d-note">All pieces composed by Caleb Martin except where otherwise noted.</p>
@@ -205,8 +210,8 @@
   <p class="d-fine"><cite>O, Caruso!</cite>, The Metropolitan Museum of Art, released under CC0.</p>
 </dialog>
 
-<script src="/js/countdown.js?v=1797281248" defer></script>
-<script src="/js/signup.js?v=1797281248" defer></script>
-<script src="/js/page.js?v=1797281248" defer></script>
+<script src="/js/countdown.js?v=1797282191" defer></script>
+<script src="/js/signup.js?v=1797282191" defer></script>
+<script src="/js/page.js?v=1797282191" defer></script>
 </body>
 </html>

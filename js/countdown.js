@@ -63,7 +63,6 @@
       } else {
         showDrawn("", "Tonight.", true);
       }
-      addProgramLink();
     } else {
       // After the concert the note is Caleb's thank-you, in his own hand.
       if (photo) {
@@ -71,18 +70,7 @@
       } else {
         showDrawn("", "Thank you.", true);
       }
-      addProgramLink();
     }
-  }
-
-  function addProgramLink() {
-    if (document.getElementById("program-link")) return;
-    var a = document.createElement("a");
-    a.id = "program-link";
-    a.className = "note-link";
-    a.href = "/program";
-    a.textContent = "Read the program →";
-    note.insertAdjacentElement("afterend", a);
   }
 
   render();

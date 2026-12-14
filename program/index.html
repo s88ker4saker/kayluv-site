@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Program — Mythmaking of Deseret</title>
 <meta name="description" content="Program for Mythmaking of Deseret, the Senior Composition Concert of Caleb Martin. Friday, December 11, 2026, First United Methodist Church, Salt Lake City.">
-<meta name="robots" content="noindex">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#17191A">
@@ -61,6 +60,24 @@ a{color:var(--accent);text-underline-offset:3px}
   font-size:.9375rem;color:var(--accent);
   cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent;
 }
+/* Same rhythm and tap target as the Lyrics disclosure, so the two read as
+   one pair of controls. The triangle is the disclosure's own, which is
+   already a play glyph. */
+.plays{margin:var(--s-1) 0 0}
+.plays a{
+  display:inline-flex;align-items:center;gap:var(--s-2);
+  min-height:44px;padding:var(--s-2) 0;
+  font-size:.9375rem;color:var(--accent);text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+}
+.plays a::before{
+  content:"";width:0;height:0;
+  border-left:6px solid currentColor;
+  border-top:4px solid transparent;border-bottom:4px solid transparent;
+}
+.plays a:hover,.plays a:focus-visible{text-decoration:underline}
+.watch-all{margin:var(--s-4) 0 0;text-align:center}
+.watch-all a{font-size:1.0625rem;font-weight:600;text-underline-offset:4px}
 .lyrics>summary::-webkit-details-marker{display:none}
 .lyrics>summary::before{
   content:"";width:0;height:0;
@@ -142,6 +159,10 @@ ol{list-style:none;margin:0;padding:0;counter-reset:piece}
 .by{margin:var(--s-1) 0 0;font-size:.9375rem;font-style:italic;color:var(--accent)}
 .f{margin:var(--s-2) 0 0;font-size:.9375rem;color:var(--ink-soft)}
 .c{margin:var(--s-1) 0 0;font-size:1rem}
+/* For a piece that is on the program but not in the recording:
+   italic and faint, so it reads as a footnote to the entry
+   rather than as part of the credits. */
+.nr{margin:var(--s-2) 0 0;font-size:.875rem;font-style:italic;color:var(--ink-faint)}
 .intermission{
   margin:var(--s-8) 0;text-align:center;
   font-size:.8125rem;letter-spacing:.18em;text-transform:uppercase;
@@ -193,11 +214,17 @@ footer cite{font-style:italic}
   <p class="sub">The Senior Composition Concert of Caleb Martin<br>
      <em>or,</em> How I Learned to Love Utah</p>
 
+  <!-- Was the information a visitor needed in advance; now the record of
+       an evening that happened. Doors went with the date it mattered on. -->
   <div class="when">
-    <strong>Friday, December 11, 2026</strong>
-    <span>7:30 PM &middot; Doors at 7:00</span>
+    <strong>Premiered Friday, December&nbsp;11, 2026</strong>
     <span>First United Methodist Church &middot; Salt Lake City</span>
   </div>
+
+  <!-- This page is now findable by its lyrics, so someone may arrive here
+       having never seen the home page. The recording has to be reachable
+       from here, not only from there. -->
+  <p class="watch-all"><a href="https://youtu.be/PbYafF6p0vM" rel="noopener">Watch the full concert &rarr;</a></p>
 
   <p class="note-line">All pieces composed by Caleb Martin except where otherwise noted.</p>
 
@@ -209,25 +236,29 @@ footer cite{font-style:italic}
   <ol>
     <li class="piece" id="organ-overture">
       <p class="t">Organ Overture</p>
-      <p class="f">Organ</p>
+      <p class="f">Organ &middot; ca.&nbsp;8&prime;</p>
       <p class="c">Scott Mills</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=560" rel="noopener">Watch from 9:20</a></p>
     </li>
     <li class="piece" id="let-there-be-light">
       <p class="t">Let There Be Light</p>
-      <p class="f">Saxophone quartet &middot; ca. 7&prime;</p>
+      <p class="f">Saxophone quartet &middot; ca.&nbsp;7&prime;</p>
       <p class="c">Avery Zeman &middot; Charlotte Smith &middot; Ayden Smith &middot; Jacob Struyk</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=1051" rel="noopener">Watch from 17:31</a></p>
     </li>
     <li class="piece" id="lost-in-the-stars">
       <p class="t">Lost in the Stars</p>
       <p class="by">composed by Kurt Weill</p>
       <p class="f">Voice and piano &middot; 3&prime;35&Prime;</p>
       <p class="c">Caleb Martin &middot; Millie Eaton</p>
+      <p class="nr">Not included in the recording. Still under copyright.</p>
     </li>
     <li class="piece" id="kolob">
       <p class="t">If You Could Hie to Kolob</p>
       <p class="by">text by W. W. Phelps</p>
-      <p class="f">Barbershop quartet &middot; ca. 3&prime;</p>
+      <p class="f">Barbershop quartet &middot; ca.&nbsp;5&prime;</p>
       <p class="c">Dillan Burnett &middot; Liam Mackle &middot; Caleb Martin &middot; Jackson Fowers</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=1574" rel="noopener">Watch from 26:14</a></p>
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
@@ -243,8 +274,9 @@ footer cite{font-style:italic}
     </li>
     <li class="piece" id="angel-or-alien">
       <p class="t">Angel or Alien</p>
-      <p class="f">Voice and piano &middot; ca. 9&prime;</p>
+      <p class="f">Voice and piano &middot; ca.&nbsp;9&prime;</p>
       <p class="c">Caleb Martin &middot; Millie Eaton</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=2023" rel="noopener">Watch from 33:43</a></p>
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
@@ -279,13 +311,15 @@ footer cite{font-style:italic}
   <ol start="6" style="counter-reset:piece 5">
     <li class="piece" id="great-is-thy-faithfulness">
       <p class="t">Great Is Thy Faithfulness</p>
-      <p class="f">Saxophone quartet</p>
+      <p class="f">Saxophone quartet &middot; ca.&nbsp;4&prime;30&Prime;</p>
       <p class="c">Avery Zeman &middot; Charlotte Smith &middot; Ayden Smith &middot; Jacob Struyk</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=2660" rel="noopener">Watch from 44:20</a></p>
     </li>
     <li class="piece" id="at-last">
       <p class="t">At Last!</p>
-      <p class="f">Voice and piano &middot; ca. 3&prime;30&Prime;</p>
+      <p class="f">Voice and piano &middot; ca.&nbsp;4&prime;</p>
       <p class="c">Dorian Dillon &middot; Millie Eaton</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=3103" rel="noopener">Watch from 51:43</a></p>
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
@@ -298,13 +332,15 @@ footer cite{font-style:italic}
     </li>
     <li class="piece" id="crickets-and-the-gulls">
       <p class="t">Crickets and the Gulls</p>
-      <p class="f">Two cellos &middot; ca. 3&prime;</p>
+      <p class="f">Two cellos &middot; ca.&nbsp;6&prime;30&Prime;</p>
       <p class="c">Aryanna Becerra &middot; Naomi Martin</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=3570" rel="noopener">Watch from 59:30</a></p>
     </li>
     <li class="piece" id="refugee-benefit">
       <p class="t">SLC Refugee Benefit Concert</p>
-      <p class="f">Voice and banjo &middot; ca. 2&prime;30&Prime;</p>
+      <p class="f">Voice and banjo &middot; ca.&nbsp;2&prime;30&Prime;</p>
       <p class="c">Caleb Martin &middot; Bentelou</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=4098" rel="noopener">Watch from 1:08:18</a></p>
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
@@ -322,8 +358,9 @@ footer cite{font-style:italic}
     </li>
     <li class="piece" id="walker-weather-sign">
       <p class="t">The Walker Weather Sign</p>
-      <p class="f">Barbershop quartet &middot; 1&prime;50&Prime;</p>
+      <p class="f">Barbershop quartet &middot; ca.&nbsp;2&prime;</p>
       <p class="c">Dillan Burnett &middot; Liam Mackle &middot; Caleb Martin &middot; Jackson Fowers</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=4336" rel="noopener">Watch from 1:12:16</a></p>
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
@@ -340,6 +377,7 @@ footer cite{font-style:italic}
       <p class="by">composed by Charles Ives</p>
       <p class="f">Voice and piano &middot; ca. 2&prime;15&Prime;</p>
       <p class="c">Caleb Martin &middot; Millie Eaton</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=4548" rel="noopener">Watch from 1:15:48</a></p>
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
@@ -351,8 +389,9 @@ footer cite{font-style:italic}
     </li>
     <li class="piece" id="day-by-day">
       <p class="t">Day by Day</p>
-      <p class="f">Barbershop quartet &middot; ca. 2&prime;30&Prime;</p>
+      <p class="f">Barbershop quartet &middot; ca.&nbsp;3&prime;</p>
       <p class="c">Dillan Burnett &middot; Liam Mackle &middot; Caleb Martin &middot; Jackson Fowers</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=4719" rel="noopener">Watch from 1:18:39</a></p>
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
@@ -383,8 +422,9 @@ footer cite{font-style:italic}
     </li>
     <li class="piece" id="at-rest">
       <p class="t">At Rest</p>
-      <p class="f">Voice and piano &middot; ca. 5&prime;</p>
+      <p class="f">Voice and piano &middot; ca.&nbsp;4&prime;</p>
       <p class="c">Caleb Martin &middot; Millie Eaton</p>
+      <p class="plays"><a href="https://youtu.be/PbYafF6p0vM?t=4992" rel="noopener">Watch from 1:23:12</a></p>
       <details class="lyrics">
         <summary>Lyrics</summary>
         <div class="words">
