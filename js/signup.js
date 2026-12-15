@@ -26,7 +26,7 @@
       if (!res.ok) throw new Error(res.status);
       form.reset();
       msg.className = "form-msg ok";
-      msg.textContent = "Thank you — you’re on the list.";
+      msg.textContent = "Thank you. You’re on the list.";
     }).catch(function () {
       msg.className = "form-msg err";
       msg.textContent = "Something went wrong. Please try again.";

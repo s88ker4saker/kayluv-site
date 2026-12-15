@@ -211,7 +211,7 @@ h1 img{display:block;width:100%;margin:0 auto}
    and faint: a breath, not a border. */
 .focus-rule{
   width:min(12rem,46%);height:0;
-  margin:var(--s-6) auto 0;border:0;
+  margin:0 auto;border:0;
   border-top:1px solid rgba(240,232,220,.30);
   box-shadow:0 1px 3px rgba(18,14,12,.55);
 }
@@ -223,6 +223,21 @@ h1 img{display:block;width:100%;margin:0 auto}
   text-shadow:var(--halo-dark),0 0 8px rgba(240,168,0,.7),0 0 17px rgba(232,92,16,.38);
 }
 .manicule{font-size:1.22em;line-height:1;vertical-align:-.07em;margin-right:var(--s-1)}
+
+/* A 44px touch target without a 44px box. These are centred lines of type
+   whose own height is 20-39px; growing them would push the composition
+   about, so the target is an invisible overlay centred on each link,
+   absolutely positioned and therefore taking no space at all. Nothing
+   moves, and the thumb gets what WCAG 2.5.8 asks for. The links sit at
+   least 45px apart, so no two overlays meet. The Instagram line in the
+   footer is left alone: the painting credit sits directly under it, so an
+   overlay there would either cover that text or move it. It is isolated —
+   nothing interactive is near enough to mis-tap into. */
+.more-link,.song-caption,.note-link{position:relative}
+.more-link::after,.song-caption::after,.note-link::after{
+  content:"";position:absolute;
+  left:0;right:0;top:50%;height:44px;transform:translateY(-50%);
+}
 /* The concert has happened, so the recording is the thing to do here and
    the dialog is a footnote at the foot of the page. The two live actions
    pair under the title: the watch link a step up the ramp, Read the
@@ -231,7 +246,12 @@ h1 img{display:block;width:100%;margin:0 auto}
 .stream-line{margin:0}
 .program-line{margin:var(--s-3) 0 0}
 .program-line .note-link{margin-top:0}
-.opening-aside{margin-top:var(--s-5)}
+/* The rule closes the Day by Day block, so it sits at the flex gap's own
+   32px: close to what it ends. Below it the step widens to 48, then the
+   tail opens at 96. Each interval about half again the last, so the page
+   reads as settling rather than drifting. Margins here are added to the
+   container's 32px gap, not instead of it. */
+.opening-aside{margin-top:var(--s-4)}
 .opening-aside .more-link{font-size:var(--t-sm)}
 /* The sentence carries no rule of its own: underlining all of it made the
    wrapped line read as a divider and told nobody where to tap. The word
@@ -279,7 +299,7 @@ h1 img{display:block;width:100%;margin:0 auto}
 .tail{
   position:relative;z-index:1;
   max-width:26rem;margin:0 auto;text-align:center;
-  padding:var(--s-9) var(--s-5) calc(env(safe-area-inset-bottom,0px) + var(--s-7));
+  padding:var(--s-8) var(--s-5) calc(env(safe-area-inset-bottom,0px) + var(--s-7));
 }
 .tail-head{
   margin:0 0 var(--s-1);
@@ -314,6 +334,8 @@ button[type="submit"][disabled]{opacity:.6;cursor:default}
 }
 .form-msg.err{color:#FFC9C6}
 .tail-social{margin:var(--s-5) 0 0;font-size:var(--t-sm)}
+/* the second social line sits closer, as a pair with the first */
+.tail-social + .tail-social{margin-top:var(--s-2)}
 .tail-social a{color:var(--cream);text-shadow:var(--halo-dark);text-underline-offset:3px}
 .tail-social a:hover,.tail-social a:focus-visible{color:var(--gold)}
 .plate-credit{
